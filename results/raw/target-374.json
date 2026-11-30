@@ -1,0 +1,23 @@
+{
+  "call_id": "target-374",
+  "request_sha256": "ed1633ba4fa770efa1591125c7acf62a35ef921fb3b7543fafd43e2e3f36a1f0",
+  "recorded": "2026-11-30T13:01:35.697706+00:00",
+  "raw_sha256": "1e3de7a900a4e15bcc3987543ac66a510b1e73a228b8b453d9b3d7dc17389eb7",
+  "raw_bytes": 942,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T13:01:35.696917Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's analyze the statements step by step:\n\n1. **Fletcher lies.**\n   - This is given directly in the problem.\n\n2. **Teressa says Fletcher lies.**\n   - Since Fletcher lies, Teressa's statement is true.\n\n3. **Vernell says Teressa lies.**\n   - Since Teressa tells the truth, Vernell's statement is false.\n\n4. **Dallas says Vernell lies.**\n   - Since Vernell lies, Dallas's statement is true.\n\n5. **Millicent says Dallas tells the truth.**\n   - Since Dallas tells the truth, Millicent's statement is true.\n\nBased on this analysis, Millicent tells the truth.\n\n<FINAL_ANSWER>\nYes\n</FINAL_ANSWER>"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 7889307834,
+    "load_duration": 45230292,
+    "prompt_eval_count": 174,
+    "prompt_eval_duration": 442304334,
+    "eval_count": 155,
+    "eval_duration": 7376789785
+  }
+}

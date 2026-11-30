@@ -1,0 +1,23 @@
+{
+  "call_id": "target-192",
+  "request_sha256": "cc68ac1c2371d1f4d9880ae8421007a03821573008850e81f428c22a21c85339",
+  "recorded": "2026-11-30T12:15:26.810031+00:00",
+  "raw_sha256": "d314d82998315377207b06a63bc971904e48236e4407d3a82f72d79e22c63710",
+  "raw_bytes": 1279,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T12:15:26.808001Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's analyze the statements step by step:\n\n1. **Delfina lies.**\n2. **Teressa says Delfina lies.**\n   - If Teressa tells the truth, then Delfina indeed lies.\n   - If Teressa lies, then Delfina tells the truth.\n3. **Amberly says Teressa tells the truth.**\n   - If Amberly tells the truth, then Teressa tells the truth.\n   - If Amberly lies, then Teressa lies.\n4. **Ryan says Amberly lies.**\n   - If Ryan tells the truth, then Amberly lies.\n   - If Ryan lies, then Amberly tells the truth.\n5. **Millie says Ryan lies.**\n   - If Millie tells the truth, then Ryan lies.\n   - If Millie lies, then Ryan tells the truth.\n\nNow, let's try to find a consistent set of truths and lies:\n\n- Assume Millie tells the truth. Then Ryan lies.\n- If Ryan lies, then Amberly tells the truth.\n- If Amberly tells the truth, then Teressa tells the truth.\n- If Teressa tells the truth, then Delfina lies.\n\nThis set of assumptions is consistent:\n- Delfina lies.\n"
+    },
+    "done": true,
+    "done_reason": "length",
+    "total_duration": 28046123125,
+    "load_duration": 1951099167,
+    "prompt_eval_count": 176,
+    "prompt_eval_duration": 697796375,
+    "eval_count": 256,
+    "eval_duration": 24170881837
+  }
+}

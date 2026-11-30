@@ -1,0 +1,23 @@
+{
+  "call_id": "target-326",
+  "request_sha256": "11aba40731bd012bbfba400919bb3c61fdfabb9a655fc23d51b738550962c53b",
+  "recorded": "2026-11-30T12:52:49.882966+00:00",
+  "raw_sha256": "f9e48bb062fc6ccb7eef4415f7f3ce2c2f7b45ae9dd9e2d41d4a0c4a22d0403d",
+  "raw_bytes": 928,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T12:52:49.879675Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's analyze the statements step by step:\n\n1. **Audrie tells the truth.**\n   - This is given directly.\n\n2. **Yoland says Audrie lies.**\n   - Since Audrie tells the truth, Yoland must be lying.\n\n3. **Shaunda says Yoland tells the truth.**\n   - Since Yoland is lying, Shaunda must also be lying.\n\n4. **Raymond says Shaunda lies.**\n   - Since Shaunda is lying, Raymond must be telling the truth.\n\n5. **Maybelle says Raymond lies.**\n   - Since Raymond is telling the truth, Maybelle must be lying.\n\nTherefore, Maybelle does not tell the truth.\n\n<FINAL_ANSWER>\nNo\n</FINAL_ANSWER>"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8785311000,
+    "load_duration": 45269042,
+    "prompt_eval_count": 178,
+    "prompt_eval_duration": 431924625,
+    "eval_count": 157,
+    "eval_duration": 8284428213
+  }
+}

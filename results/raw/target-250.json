@@ -1,0 +1,23 @@
+{
+  "call_id": "target-250",
+  "request_sha256": "72bf22e47239241535877ee7c08e372976bc77abe358416cbc686c06c84b2d20",
+  "recorded": "2026-11-30T12:34:53.704334+00:00",
+  "raw_sha256": "7befd8d991be1e63610144783598ac6f2e5e34b87fa040aad2d6cf0b1bd9eb2a",
+  "raw_bytes": 1035,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T12:34:53.683416Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's analyze the statements step by step:\n\n1. **Person_2 lies.**\n2. **Person_1 says Person_2 lies.**\n   - If Person_2 lies, then Person_1 is telling the truth.\n3. **Person_0 says Person_1 tells the truth.**\n   - If Person_1 tells the truth, then Person_0 is telling the truth.\n4. **Person_3 says Person_0 lies.**\n   - If Person_0 tells the truth, then Person_3 is lying.\n5. **Person_4 says Person_3 tells the truth.**\n   - If Person_3 is lying, then Person_4 is lying.\n\nFrom the analysis:\n- Person_2 lies.\n- Person_1 tells the truth.\n- Person_0 tells the truth.\n- Person_3 lies.\n- Person_4 lies.\n\nTherefore, Person_4 does not tell the truth.\n\n<FINAL_ANSWER>\nNo\n</FINAL_ANSWER>"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 19359699166,
+    "load_duration": 895782333,
+    "prompt_eval_count": 188,
+    "prompt_eval_duration": 718798500,
+    "eval_count": 205,
+    "eval_duration": 17438455419
+  }
+}

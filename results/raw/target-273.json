@@ -1,0 +1,23 @@
+{
+  "call_id": "target-273",
+  "request_sha256": "63903eefe669df53c2193be8881e9dc433837f01b04268b5e5a65f512cee492b",
+  "recorded": "2026-11-30T12:42:18.927378+00:00",
+  "raw_sha256": "c3aec37b8589f52fb3120171c9d373921e82ae59826f69b9d7ff0b3478e87e92",
+  "raw_bytes": 1290,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T12:42:18.926086Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's analyze the statements step by step:\n\n1. **Sal lies.**\n2. **Kristian says Sal lies.**\n   - If Kristian is telling the truth, then Sal indeed lies.\n   - If Kristian is lying, then Sal tells the truth.\n\n3. **Helene says Kristian lies.**\n   - If Helene is telling the truth, then Kristian is lying.\n   - If Helene is lying, then Kristian is telling the truth.\n\n4. **Inga says Helene tells the truth.**\n   - If Inga is telling the truth, then Helene is telling the truth.\n   - If Inga is lying, then Helene is lying.\n\n5. **Michael says Inga tells the truth.**\n   - If Michael is telling the truth, then Inga is telling the truth.\n   - If Michael is lying, then Inga is lying.\n\nNow, let's try to find a consistent set of truths and lies:\n\n- Assume **Michael tells the truth**:\n  - If Michael tells the truth, then Inga tells the truth.\n  - If Inga tells the truth, then Helene tells the truth.\n  - If Helene tells the truth, then Kristian lies.\n  -"
+    },
+    "done": true,
+    "done_reason": "length",
+    "total_duration": 20263266417,
+    "load_duration": 74290375,
+    "prompt_eval_count": 174,
+    "prompt_eval_duration": 598538042,
+    "eval_count": 256,
+    "eval_duration": 19514805712
+  }
+}

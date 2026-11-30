@@ -1,0 +1,23 @@
+{
+  "call_id": "target-308",
+  "request_sha256": "beac0d66fb33b15aa76bab9dcb740c13ca4cd1f256ff0cd1d729c607542f1da3",
+  "recorded": "2026-11-30T12:49:12.502448+00:00",
+  "raw_sha256": "f8c8af83aee1facea17671499ceca3f8112f6c2a960cfc7740e99e8ff587ac0b",
+  "raw_bytes": 860,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T12:49:12.500828Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's analyze the statements step by step:\n\n1. Jerry tells the truth.\n2. Raymond says Jerry tells the truth. Since Jerry tells the truth, Raymond is telling the truth.\n3. Yoland says Raymond tells the truth. Since Raymond tells the truth, Yoland is telling the truth.\n4. Elanor says Yoland tells the truth. Since Yoland tells the truth, Elanor is telling the truth.\n5. Jamey says Elanor lies. Since Elanor tells the truth, Jamey is lying.\n\nTherefore, Jamey does not tell the truth.\n\n<FINAL_ANSWER>\nNo\n</FINAL_ANSWER>"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8066275708,
+    "load_duration": 57730500,
+    "prompt_eval_count": 180,
+    "prompt_eval_duration": 488277750,
+    "eval_count": 133,
+    "eval_duration": 7483776995
+  }
+}

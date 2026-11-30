@@ -1,0 +1,23 @@
+{
+  "call_id": "target-249",
+  "request_sha256": "df99951ac426d65bc28d275caf60f9f27355acaa931dff39724e4e3ddd45c87b",
+  "recorded": "2026-11-30T12:34:33.924336+00:00",
+  "raw_sha256": "1314c40e7ecc7a0d7c60b89288bffa65f40ceda6c2ed0d4584e760b834638b65",
+  "raw_bytes": 1316,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T12:34:33.594549Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's analyze the statements step by step:\n\n1. **Helene lies.**\n2. **Delfina says Helene lies.**\n   - If Delfina is telling the truth, then Helene indeed lies.\n   - If Delfina is lying, then Helene tells the truth.\n3. **Christie says Delfina tells the truth.**\n   - If Christie is telling the truth, then Delfina tells the truth.\n   - If Christie is lying, then Delfina lies.\n4. **Jerry says Christie lies.**\n   - If Jerry is telling the truth, then Christie lies.\n   - If Jerry is lying, then Christie tells the truth.\n5. **Tamika says Jerry tells the truth.**\n   - If Tamika is telling the truth, then Jerry tells the truth.\n   - If Tamika is lying, then Jerry lies.\n\nNow, let's try to find a consistent set of truths and lies:\n\n- Assume Tamika tells the truth. Then Jerry tells the truth.\n- If Jerry tells the truth, then Christie lies.\n- If Christie lies, then Delfina lies.\n- If Delfina lies, then Helene tells the truth.\n\nThis set of assumptions is consistent:\n- Helene"
+    },
+    "done": true,
+    "done_reason": "length",
+    "total_duration": 25474623666,
+    "load_duration": 102688875,
+    "prompt_eval_count": 176,
+    "prompt_eval_duration": 673652083,
+    "eval_count": 256,
+    "eval_duration": 24045681121
+  }
+}

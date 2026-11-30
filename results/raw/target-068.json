@@ -1,0 +1,23 @@
+{
+  "call_id": "target-068",
+  "request_sha256": "552d24c81b8d299e3bc2b60b9f18a83845ac99fd97de49431efbe872abe173b2",
+  "recorded": "2026-11-30T11:34:17.624232+00:00",
+  "raw_sha256": "a880a702b2cf00823494fee24f29f4a04d37889fbfed94169834756e03e0c136",
+  "raw_bytes": 1236,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T11:34:17.618466Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's break down the instructions step by step to determine if you return to the starting point:\n\n1. **Always face forward.**\n2. **Take 8 steps backward.** (You are now 8 steps behind the starting point.)\n3. **Take 8 steps forward.** (You return to the starting point.)\n4. **Take 10 steps forward.** (You are now 10 steps ahead of the starting point.)\n5. **Take 8 steps backward.** (You are now 2 steps ahead of the starting point.)\n6. **Take 8 steps right.** (You are now 2 steps ahead and 8 steps to the right of the starting point.)\n7. **Take 6 steps backward.** (You are now 2 steps behind and 8 steps to the right of the starting point.)\n8. **Take 7 steps forward.** (You are now 5 steps ahead and 8 steps to the right of the starting point.)\n9. **Take 8 steps forward.** (You are now 13 steps ahead and 8 steps to the right of the starting point.)\n10. **Take 1 step right.** (You are now 13 steps ahead"
+    },
+    "done": true,
+    "done_reason": "length",
+    "total_duration": 28019694667,
+    "load_duration": 145622417,
+    "prompt_eval_count": 219,
+    "prompt_eval_duration": 941691458,
+    "eval_count": 256,
+    "eval_duration": 26738487089
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "call_id": "target-348",
+  "request_sha256": "707221121fe7a5d02a2450a24362d34d3a67826cb3e886df7502737d98054974",
+  "recorded": "2026-11-30T12:56:59.678316+00:00",
+  "raw_sha256": "2f94e38190427864ee41d9ddf92de6092e5c3099349b84b6a1b2e6038518b7f5",
+  "raw_bytes": 1308,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T12:56:59.511759Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's analyze the statements step by step:\n\n1. **Alejandro lies.**\n2. **Bernita says Alejandro lies.**\n   - If Bernita is telling the truth, then Alejandro indeed lies.\n   - If Bernita is lying, then Alejandro tells the truth.\n\n3. **Andree says Bernita tells the truth.**\n   - If Andree is telling the truth, then Bernita tells the truth.\n   - If Andree is lying, then Bernita lies.\n\n4. **Sima says Andree tells the truth.**\n   - If Sima is telling the truth, then Andree tells the truth.\n   - If Sima is lying, then Andree lies.\n\n5. **Inga says Sima tells the truth.**\n   - If Inga is telling the truth, then Sima tells the truth.\n   - If Inga is lying, then Sima lies.\n\nNow, let's consider the implications:\n\n- If Inga tells the truth, then Sima tells the truth.\n- If Sima tells the truth, then Andree tells the truth.\n- If Andree tells the truth, then Bernita tells the truth.\n- If Bernita tells the truth, then Alejandro lies.\n\nThis creates a consistent chain of"
+    },
+    "done": true,
+    "done_reason": "length",
+    "total_duration": 14463449083,
+    "load_duration": 67547625,
+    "prompt_eval_count": 178,
+    "prompt_eval_duration": 385736833,
+    "eval_count": 256,
+    "eval_duration": 13381140619
+  }
+}

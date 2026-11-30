@@ -1,0 +1,23 @@
+{
+  "call_id": "target-209",
+  "request_sha256": "43326ba82ab56f0c569886cb51fa1f67976b83d23907618cafd3581b68bd7e4f",
+  "recorded": "2026-11-30T12:20:45.189315+00:00",
+  "raw_sha256": "bb78d9ba55bad43fbcfcfe9ebeb04d9d6f70562ecb711825b56d9e01fed690e9",
+  "raw_bytes": 898,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T12:20:45.096682Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's analyze the statements step by step:\n\n1. **Sima lies.**\n   - This is given directly.\n\n2. **Millie says Sima tells the truth.**\n   - Since Sima lies, Millie's statement is false.\n\n3. **Jerry says Millie tells the truth.**\n   - Since Millie lies, Jerry's statement is false.\n\n4. **Vina says Jerry lies.**\n   - Since Jerry lies, Vina's statement is true.\n\n5. **Maybelle says Vina tells the truth.**\n   - Since Vina's statement is true, Maybelle's statement is true.\n\nTherefore, Maybelle tells the truth.\n\n<FINAL_ANSWER>\nYes\n</FINAL_ANSWER>"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 15470397583,
+    "load_duration": 135401333,
+    "prompt_eval_count": 180,
+    "prompt_eval_duration": 404042709,
+    "eval_count": 153,
+    "eval_duration": 14552534292
+  }
+}

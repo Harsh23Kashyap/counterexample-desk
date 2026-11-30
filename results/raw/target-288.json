@@ -1,0 +1,23 @@
+{
+  "call_id": "target-288",
+  "request_sha256": "30162eac0f64a18414cd16c53b3077fd08cb6068f11059e2bee7f42144cde919",
+  "recorded": "2026-11-30T12:45:00.823011+00:00",
+  "raw_sha256": "c710ec5f7273ed20f069fb5dd216eddd9fd95563b49c2b1d921204b16363fb5c",
+  "raw_bytes": 1236,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T12:45:00.821144Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's analyze the statements step by step:\n\n1. **Sherrie lies.**\n2. **Gwenn says Sherrie lies.**\n   - If Gwenn is telling the truth, then Sherrie indeed lies.\n   - If Gwenn is lying, then Sherrie tells the truth.\n\n3. **Sima says Gwenn lies.**\n   - If Sima is telling the truth, then Gwenn is lying.\n   - If Sima is lying, then Gwenn is telling the truth.\n\n4. **Tamika says Sima tells the truth.**\n   - If Tamika is telling the truth, then Sima is telling the truth.\n   - If Tamika is lying, then Sima is lying.\n\n5. **Millicent says Tamika tells the truth.**\n   - If Millicent is telling the truth, then Tamika is telling the truth.\n   - If Millicent is lying, then Tamika is lying.\n\nNow, let's try to find a consistent set of truths and lies:\n\n- Assume Millicent tells the truth. Then Tamika tells the truth.\n- If Tamika tells the truth, then Sima tells the truth.\n- If Sima tells the truth, then"
+    },
+    "done": true,
+    "done_reason": "length",
+    "total_duration": 16531821458,
+    "load_duration": 206459041,
+    "prompt_eval_count": 182,
+    "prompt_eval_duration": 510467416,
+    "eval_count": 256,
+    "eval_duration": 15584619406
+  }
+}

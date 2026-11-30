@@ -1,0 +1,23 @@
+{
+  "call_id": "target-298",
+  "request_sha256": "8fd6538b4395c614a7308b53c94ca68c10e547219d76c8f22d0719147a0aa1ab",
+  "recorded": "2026-11-30T12:47:19.807199+00:00",
+  "raw_sha256": "bc4070c8b8aa229a906e6c5db941499abf87190d311ccd089e0dde7062e95104",
+  "raw_bytes": 1296,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T12:47:19.80173Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's analyze the statements step by step:\n\n1. Person_3 lies.\n2. Person_1 says Person_3 tells the truth.\n3. Person_2 says Person_1 tells the truth.\n4. Person_0 says Person_2 tells the truth.\n5. Person_4 says Person_0 tells the truth.\n\nWe need to determine if Person_4 tells the truth.\n\nFirst, let's consider Person_3's statement:\n- Person_3 lies, so Person_3's statement is false.\n\nNext, let's consider Person_1's statement:\n- Person_1 says Person_3 tells the truth. Since Person_3 lies, Person_1's statement is false.\n\nNow, let's consider Person_2's statement:\n- Person_2 says Person_1 tells the truth. Since Person_1's statement is false, Person_2's statement is false.\n\nNext, let's consider Person_0's statement:\n- Person_0 says Person_2 tells the truth. Since Person_2's statement is false, Person_0's statement is false.\n\nFinally, let's consider Person_4's statement:\n- Person_4 says Person_0 tells the truth. Since Person_0's statement is false, Person"
+    },
+    "done": true,
+    "done_reason": "length",
+    "total_duration": 16733155792,
+    "load_duration": 59107875,
+    "prompt_eval_count": 192,
+    "prompt_eval_duration": 552795125,
+    "eval_count": 256,
+    "eval_duration": 16036118795
+  }
+}

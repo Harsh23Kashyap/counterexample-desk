@@ -1,0 +1,23 @@
+{
+  "call_id": "target-281",
+  "request_sha256": "6e54e9a4365123b6beb67da8d15766b2d3f07952085c898345e79ee125d10900",
+  "recorded": "2026-11-30T12:43:24.259218+00:00",
+  "raw_sha256": "5fdeee38d34ba3257b7a9a723603de98ab3d57ddd6b22b32cc14db9cc58a2ea0",
+  "raw_bytes": 850,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T12:43:24.258786Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's analyze the statements step by step:\n\n1. Shalonda lies.\n2. Teressa says Shalonda tells the truth. Since Shalonda lies, Teressa must be lying.\n3. Tamika says Teressa lies. Since Teressa is lying, Tamika must be telling the truth.\n4. Lorine says Tamika tells the truth. Since Tamika is telling the truth, Lorine must be telling the truth.\n5. Jaymie says Lorine lies. Since Lorine is telling the truth, Jaymie must be lying.\n\nTherefore, Jaymie does not tell the truth.\n\n<FINAL_ANSWER>\nNo\n</FINAL_ANSWER>"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 6587869042,
+    "load_duration": 50118500,
+    "prompt_eval_count": 180,
+    "prompt_eval_duration": 371775417,
+    "eval_count": 136,
+    "eval_duration": 6141199539
+  }
+}

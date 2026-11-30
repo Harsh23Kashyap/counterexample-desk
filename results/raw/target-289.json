@@ -1,0 +1,23 @@
+{
+  "call_id": "target-289",
+  "request_sha256": "789d58d9275e629fd87930b06a8779a70861f69b022b8c9b67053b58a9ad31ab",
+  "recorded": "2026-11-30T12:45:17.921626+00:00",
+  "raw_sha256": "c295461eeaef25bb03ddb6096a15e6877ac89eeb21e494acc2ea47309618f552",
+  "raw_bytes": 1225,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T12:45:17.914158Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's analyze the statements step by step:\n\n1. **Person_2 lies.**\n2. **Person_0 says Person_2 lies.**\n   - If Person_0 is telling the truth, then Person_2 indeed lies.\n   - If Person_0 is lying, then Person_2 tells the truth.\n\n3. **Person_3 says Person_0 lies.**\n   - If Person_3 is telling the truth, then Person_0 is lying.\n   - If Person_3 is lying, then Person_0 is telling the truth.\n\n4. **Person_4 says Person_3 tells the truth.**\n   - If Person_4 is telling the truth, then Person_3 is telling the truth.\n   - If Person_4 is lying, then Person_3 is lying.\n\n5. **Person_1 says Person_4 tells the truth.**\n   - If Person_1 is telling the truth, then Person_4 is telling the truth.\n   - If Person_1 is lying, then Person_4 is lying.\n\nNow, let's try to find a consistent set of truths and lies:\n\n- Assume Person_4 is telling the truth (Person_4 tells the truth).\n  - Then Person_3 is"
+    },
+    "done": true,
+    "done_reason": "length",
+    "total_duration": 17089530000,
+    "load_duration": 130241792,
+    "prompt_eval_count": 188,
+    "prompt_eval_duration": 463265083,
+    "eval_count": 256,
+    "eval_duration": 16414607399
+  }
+}

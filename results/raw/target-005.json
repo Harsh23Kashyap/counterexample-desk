@@ -1,0 +1,23 @@
+{
+  "call_id": "target-005",
+  "request_sha256": "f9309f25fe57093205de41f8c831bb018d7073e1c7ff889ec7b9cdcd3129ec52",
+  "recorded": "2026-11-30T11:14:14.944614+00:00",
+  "raw_sha256": "8e85ac96416acdeecac02ca72f35464a130ee932737e8e3f21964cff83d7609c",
+  "raw_bytes": 1246,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T11:14:14.943114Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's break down the instructions step by step to determine if you return to the starting point:\n\n1. **Turn right.**\n   - You are now facing east.\n\n2. **Take 5 steps forward.**\n   - You are now 5 steps east of the starting point.\n\n3. **Take 6 steps forward.**\n   - You are now 11 steps east of the starting point.\n\n4. **Take 4 steps forward.**\n   - You are now 15 steps east of the starting point.\n\n5. **Take 1 step forward.**\n   - You are now 16 steps east of the starting point.\n\n6. **Turn around.**\n   - You are now facing west.\n\n7. **Take 6 steps forward.**\n   - You are now 10 steps east of the starting point.\n\n8. **Take 10 steps forward.**\n   - You are now 20 steps east of the starting point.\n\n9. **Turn around.**\n   - You are now facing west.\n\n10. **Take 1 step right.**\n    - You are now facing south.\n\n11. **Take 1 step left.**\n    - You are now facing west.\n\nAfter following all the"
+    },
+    "done": true,
+    "done_reason": "length",
+    "total_duration": 24454746292,
+    "load_duration": 269447459,
+    "prompt_eval_count": 212,
+    "prompt_eval_duration": 803513667,
+    "eval_count": 256,
+    "eval_duration": 23102903042
+  }
+}

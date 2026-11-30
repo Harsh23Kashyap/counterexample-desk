@@ -1,0 +1,23 @@
+{
+  "call_id": "target-073",
+  "request_sha256": "5a680e100b6f9f96a81bd4ca023cd4363e6e1d934d7e7af2eeeec679fd90e127",
+  "recorded": "2026-11-30T11:35:54.294819+00:00",
+  "raw_sha256": "99572dd23246832979c8770f32389a37f82a22840bd185a7883439b98db24c21",
+  "raw_bytes": 731,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T11:35:54.294043Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's solve this step by step:\n\n1. Start at the origin (0, 0).\n2. Always face forward.\n3. Take 1 step backward: Position = (0, -1).\n4. Take 4 steps backward: Position = (0, -5).\n5. Take 4 steps backward: Position = (0, -9).\n6. Take 9 steps forward: Position = (0, 0).\n\nAfter following all the instructions, you return to the starting point (0, 0).\n\n<FINAL_ANSWER>\nYes\n</FINAL_ANSWER>"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13023592416,
+    "load_duration": 115370583,
+    "prompt_eval_count": 182,
+    "prompt_eval_duration": 610936333,
+    "eval_count": 121,
+    "eval_duration": 12240254123
+  }
+}

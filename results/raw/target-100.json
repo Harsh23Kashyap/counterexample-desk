@@ -1,0 +1,23 @@
+{
+  "call_id": "target-100",
+  "request_sha256": "f73e7dd16704722938dd47db4364db1f3fe29e1a4efaaa055e2cbb6f8f95d6a1",
+  "recorded": "2026-11-30T11:43:55.862360+00:00",
+  "raw_sha256": "07c4cd1513842fbaaacd7d708992655acc8aeca468712ab990e6c71c5577e6c6",
+  "raw_bytes": 731,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T11:43:55.853996Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's solve this step by step:\n\n1. Start at the origin (0, 0) facing forward (positive x-axis).\n2. Take 1 step left: Position = (-1, 0).\n3. Take 7 steps left: Position = (-8, 0).\n4. Take 2 steps right: Position = (-6, 0).\n5. Take 6 steps right: Position = (0, 0).\n\nAfter following all the instructions, you end up back at the starting point (0, 0).\n\n<FINAL_ANSWER>\nYes\n</FINAL_ANSWER>"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13322810292,
+    "load_duration": 237907542,
+    "prompt_eval_count": 182,
+    "prompt_eval_duration": 543031208,
+    "eval_count": 124,
+    "eval_duration": 12233282907
+  }
+}

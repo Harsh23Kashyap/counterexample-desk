@@ -1,0 +1,23 @@
+{
+  "call_id": "target-020",
+  "request_sha256": "e69dbee3f26334a57f6478fd83c5e5568e1ff6a138dc7427fb091156bfd0d6a3",
+  "recorded": "2026-11-30T11:19:33.944569+00:00",
+  "raw_sha256": "9d23efd2ebf61d4c5f773cd04806c1a956ee581bf570ad69b8205e236f4ce11f",
+  "raw_bytes": 1164,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T11:19:33.943201Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's break down the instructions step by step to determine if you return to the starting point:\n\n1. **Turn left.**\n   - You are now facing left.\n\n2. **Turn around.**\n   - You are now facing right.\n\n3. **Take 1 step forward.**\n   - You move 1 step to the right.\n\n4. **Take 10 steps forward.**\n   - You move 10 steps to the right, totaling 11 steps to the right.\n\n5. **Turn around.**\n   - You are now facing left.\n\n6. **Take 7 steps forward.**\n   - You move 7 steps to the left, totaling 4 steps to the right (11 - 7 = 4).\n\n7. **Take 4 steps forward.**\n   - You move 4 steps to the left, totaling 0 steps to the right (4 - 4 = 0).\n\n8. **Take 1 step right.**\n   - You move 1 step to the right, totaling 1 step to the right.\n\n9. **Take 1 step left.**\n   - You move 1 step to the left, totaling 0 steps to the right (1 - 1 = "
+    },
+    "done": true,
+    "done_reason": "length",
+    "total_duration": 21259952750,
+    "load_duration": 65658000,
+    "prompt_eval_count": 200,
+    "prompt_eval_duration": 604337459,
+    "eval_count": 256,
+    "eval_duration": 20531501504
+  }
+}

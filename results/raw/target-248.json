@@ -1,0 +1,23 @@
+{
+  "call_id": "target-248",
+  "request_sha256": "d28195b22959f63b3ca210bd87c62ba9e494cc8b1b6d08c4a715ad80d34f488e",
+  "recorded": "2026-11-30T12:34:08.038223+00:00",
+  "raw_sha256": "b22731eb93a022a8b939b552337a8b1ba025bba8135dc2678e7cd05bd287449e",
+  "raw_bytes": 840,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T12:34:08.019718Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's analyze the statements step by step:\n\n1. Jamey tells the truth.\n2. Raymond says Jamey lies. Since Jamey tells the truth, Raymond must be lying.\n3. Audrie says Raymond lies. Since Raymond is indeed lying, Audrie must be telling the truth.\n4. Michaela says Audrie lies. Since Audrie tells the truth, Michaela must be lying.\n5. Rashida says Michaela lies. Since Michaela is lying, Rashida must be telling the truth.\n\nTherefore, Rashida tells the truth.\n\n<FINAL_ANSWER>\nYes\n</FINAL_ANSWER>"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 16247715125,
+    "load_duration": 1077291833,
+    "prompt_eval_count": 174,
+    "prompt_eval_duration": 2626152541,
+    "eval_count": 125,
+    "eval_duration": 11835371550
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "call_id": "target-014",
+  "request_sha256": "41dfe15777435cb1e912b70288e7a7be64db16dacd1fcb5df33bca2142be1fa9",
+  "recorded": "2026-11-30T11:17:30.235025+00:00",
+  "raw_sha256": "2e002dbcf4f80bcbd7a427b47224f0ac697b5e0cc86c8afbd746160995c4d069",
+  "raw_bytes": 1035,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T11:17:30.213043Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's solve this step by step:\n\n1. **Initial Position**: Assume you start at the origin (0, 0) facing forward (positive y-axis).\n\n2. **First Movement**: Take 10 steps forward.\n   - New position: (0, 10)\n\n3. **Second Movement**: Take 4 steps forward.\n   - New position: (0, 14)\n\n4. **Third Movement**: Take 7 steps backward.\n   - New position: (0, 7)\n\n5. **Fourth Movement**: Take 7 steps backward.\n   - New position: (0, 0)\n\n6. **Fifth Movement**: Take 1 step right.\n   - New position: (1, 0)\n\n7. **Sixth Movement**: Take 1 step left.\n   - New position: (0, 0)\n\nAfter completing all the movements, you end up at the starting point (0, 0).\n\n<FINAL_ANSWER>\nYes\n</FINAL_ANSWER>"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 19190296000,
+    "load_duration": 128913167,
+    "prompt_eval_count": 195,
+    "prompt_eval_duration": 615162542,
+    "eval_count": 208,
+    "eval_duration": 18224520704
+  }
+}

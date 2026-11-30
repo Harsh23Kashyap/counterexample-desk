@@ -1,0 +1,23 @@
+{
+  "call_id": "target-369",
+  "request_sha256": "0014cdee656d0ea058aa21b0f9935de0da8a1d4d840550dcf1350ecae8168316",
+  "recorded": "2026-11-30T13:00:49.220041+00:00",
+  "raw_sha256": "af4101429001bbcbe87196c19b22ca653255d369286a70df215bc059b389ecbb",
+  "raw_bytes": 1111,
+  "response": {
+    "model": "qwen2.5-coder:14b-instruct",
+    "created_at": "2026-11-30T13:00:49.219154Z",
+    "message": {
+      "role": "assistant",
+      "content": "Let's analyze the statements step by step:\n\n1. Willian tells the truth.\n2. Michaela says Willian tells the truth.\n3. Sima says Michaela lies.\n4. Inga says Sima tells the truth.\n5. Audrie says Inga lies.\n\nWe need to determine if Audrie tells the truth.\n\nFirst, let's assume Willian tells the truth (which is given in the problem).\n\nIf Willian tells the truth, then Michaela's statement (Willian tells the truth) is also true.\n\nIf Michaela's statement is true, then Sima's statement (Michaela lies) must be false.\n\nIf Sima's statement is false, then Inga's statement (Sima tells the truth) must be false.\n\nIf Inga's statement is false, then Audrie's statement (Inga lies) must be true.\n\nTherefore, Audrie tells the truth.\n\n<FINAL_ANSWER>\nYes\n</FINAL_ANSWER>"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 9943264792,
+    "load_duration": 43078584,
+    "prompt_eval_count": 180,
+    "prompt_eval_duration": 434777958,
+    "eval_count": 198,
+    "eval_duration": 9435639533
+  }
+}
