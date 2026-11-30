@@ -1,0 +1,62 @@
+{
+  "paper": {
+    "arxiv": "2611.14704v1",
+    "pages": 30,
+    "sha256": "70584ba61cd35679d80da299c809567207751953c973f9773b57ae7da8a71a2d"
+  },
+  "repository": "https://github.com/rajesh-lab/code-as-explanations",
+  "commit": "4cb7e661d314df71c25419fa780a317ffe501160",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "8730f64d5f9aeec08f692b76ce04d4b2e0c41a39a8d416267dd56394d161a3d9",
+      "bytes": 1067
+    },
+    {
+      "path": "README.md",
+      "sha256": "1bac6693952ed2eee7c9b4afdd376b96a600757ecbe8875a0eae970ccfa5da8c",
+      "bytes": 6659
+    },
+    {
+      "path": "assets/fig1.png",
+      "sha256": "da655be17cebd3b2ff3390df96dc8e3c5a8c48a1d0b5492c4f12282c3d4572be",
+      "bytes": 722101
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "c6b64b2f33e48c0e96c5a161cdd0332cd4c7c4839122212c7c0eb39f9299ec83",
+      "bytes": 219
+    },
+    {
+      "path": "scripts/code_as_explanations.py",
+      "sha256": "6fd6729766a024634d54f15a6d4f47ae1a98529a226148889554454a26dc05f9",
+      "bytes": 17902
+    },
+    {
+      "path": "src/claude_utils.py",
+      "sha256": "757e3eff6d544a844808c72328b3c274faab81494e1286bf7a28b59ce060ad7e",
+      "bytes": 8004
+    },
+    {
+      "path": "src/datasets.py",
+      "sha256": "a52a6af967a15a9fdde69a169554780fc573bc637eb92279f9e03986882f5f62",
+      "bytes": 6524
+    },
+    {
+      "path": "src/models.py",
+      "sha256": "509b164c6724cd2fc51394b11bc426d5b1954f04449798aec4e09574da39c249",
+      "bytes": 3264
+    },
+    {
+      "path": "src/sufficiency.py",
+      "sha256": "6f77a4cd97868a2d753d1beef0c6498c78dcececf359892a996f4d32d8d30f6a",
+      "bytes": 9542
+    },
+    {
+      "path": "src/utils.py",
+      "sha256": "c19974447458766c1466282d198bed4b1921b8d080abca5de1fac6a4fe37cd9d",
+      "bytes": 13617
+    }
+  ]
+}
