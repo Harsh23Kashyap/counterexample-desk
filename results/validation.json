@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "tasks": 2,
+  "held_out_questions": 64,
+  "generated_candidates": 12,
+  "bootstrap_draws": 10000,
+  "scope": "Independent selection/denominator/ties/coverage/correctness/stability/bootstrap reconstruction; program replay is separate.",
+  "raw_responses_verified": 396
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "execution_records_equal": true,
+  "predictions_equal": true,
+  "summary_equal": true,
+  "fresh_programs": 12,
+  "target_model_calls": 0,
+  "scope": "Fresh execution of saved programs and all metrics, not fresh target model inference."
+}
