@@ -3,6 +3,7 @@ import datetime
 import hashlib
 import json
 from pathlib import Path
+import sys
 import urllib.request
 import requests_plan
 
@@ -11,6 +12,8 @@ ROOT = Path(__file__).resolve().parent
 
 def verify_freeze():
     frozen = json.loads((ROOT/'results/freeze.json').read_text())
+    if frozen['python_version']!=sys.version:
+        raise ValueError('Python runtime changed')
     for name, digest in frozen['files'].items():
         if hashlib.sha256((ROOT/name).read_bytes()).hexdigest()!=digest:
             raise ValueError('Frozen input changed: '+name)
