@@ -1,0 +1,3074 @@
+[
+  {
+    "task": "navigate",
+    "id": "e156510d8e1318da4f2c74f0b0e808856198e347108c622e4d8f9e1a6be72358",
+    "publisher_position": 73,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps forward. Take 2 steps backward. Take 10 steps backward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "ff4d7493ceb03425a347b3f7bf7aab1a03664febc7ea30c82d8eda12f16581a7"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 3 steps forward. Take 2 steps backward. Take 10 steps backward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "83c5109ea75d77a37c43f471993f5b58508623f66b62299258b978e19953a699"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps forward. Take 2 steps backward. Take 10 steps backward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "37cd606d1982b778e0c4da9a87b16f76900b20f04abad077e1766699f9df2fff"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "f126e9c8428d8018deba4fed501be869968515ae5d73cc493db6f8ccc113915e",
+    "publisher_position": 188,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 5 steps. Take 6 steps. Take 4 steps. Take 1 step. Turn around. Take 6 steps. Take 10 steps. Turn around.\nOptions:\n- Yes\n- No",
+        "input_sha256": "f650b7e0970e6d4fe34e9b68f05e4006a153146db086a3bd9112bd12fc55fe9d"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 1 step forward. Take 4 steps forward. Take 6 steps forward. Take 4 steps forward. Take 1 step forward. Turn around. Take 6 steps forward. Take 10 steps forward. Turn around.\nOptions:\n- Yes\n- No",
+        "input_sha256": "f3b89c9e1ff3e91116cfc050bc3af5c8999033e4d15efd8dbf09210173277dc6"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 5 steps forward. Take 6 steps forward. Take 4 steps forward. Take 1 step forward. Turn around. Take 6 steps forward. Take 10 steps forward. Turn around. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "7a9217cedc53dd99130fbc393d11eac3f1d85735cc0bc9f9ad2920a1c10538e3"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "1c579dcf925e5f0715ab7b619fdb6243b6a88d0402d812b4b9690c2a40b21971",
+    "publisher_position": 139,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps left. Take 5 steps right. Take 2 steps left. Take 2 steps right. Take 6 steps forward. Take 10 steps backward. Take 1 step forward. Take 6 steps left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "c43d69369500a3689ca0cf12260ae1be60ace98a5f830727bf8ab573bd54b440"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step left. Take 8 steps left. Take 5 steps right. Take 2 steps left. Take 2 steps right. Take 6 steps forward. Take 10 steps backward. Take 1 step forward. Take 6 steps left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "1fea2641dfa1d48676d9948099e01697037aa509c060b6cabc682da937031019"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps left. Take 5 steps right. Take 2 steps left. Take 2 steps right. Take 6 steps forward. Take 10 steps backward. Take 1 step forward. Take 6 steps left. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "887810683adbefdc10ec75761c0e3a4ccdc46c60bb23bb5c58958dcdce3756de"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "e9a2b2d0247b9d4fd2f50a3f20556486c6431ee7477ad3f9ba7ef81a1303b96e",
+    "publisher_position": 192,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps backward. Take 9 steps backward. Take 9 steps backward. Take 9 steps left. Take 10 steps right. Take 3 steps right. Take 3 steps forward. Take 9 steps right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "ebde5c0161fc4bac4def522ce67435782a8b4f57d06fc7dc42c18be2df6514aa"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step backward. Take 9 steps backward. Take 9 steps backward. Take 9 steps backward. Take 9 steps left. Take 10 steps right. Take 3 steps right. Take 3 steps forward. Take 9 steps right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "4bc4ef6660f6554479c241c5d1c58429a094e88e6588beee49f27e0dd00b311a"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps backward. Take 9 steps backward. Take 9 steps backward. Take 9 steps left. Take 10 steps right. Take 3 steps right. Take 3 steps forward. Take 9 steps right. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "1a8eb367f5ac6d7ed54e76b677ed5912c8cab9c2950069a4719594c97340a48f"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "0c4169a2cf1a8e2338b5cc329b3cefdccb58cfa08037fdac5f7e2f99c88aa334",
+    "publisher_position": 79,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps forward. Take 4 steps forward. Take 7 steps backward. Take 7 steps backward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "5f1225af3e977216fdacf48f2536d7bc5e482ab5142f026a7bc3affa0f6c7e96"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 9 steps forward. Take 4 steps forward. Take 7 steps backward. Take 7 steps backward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "fab58a2993201fd82e76b7f3b2c22b8f7ffc0eca71d7479fc3da22eb41c42184"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps forward. Take 4 steps forward. Take 7 steps backward. Take 7 steps backward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "b441911c654e09aa757ba1481b17bafbae49699c1d7a479e9ce10631520866a9"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "24a92211447f385737ce749d5741287b93096ae757ae177b863bfafd508d5b17",
+    "publisher_position": 7,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps forward. Take 7 steps backward. Take 7 steps backward. Take 8 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "ae8dfc25f99de7805f29fe1f6328b86f3e3464d2264e9979019b5c3a3685420e"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 5 steps forward. Take 7 steps backward. Take 7 steps backward. Take 8 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "c44fda1f9e5a6a655fb978177c5e94c8f6df996f73af4c1368f9623c861610a5"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps forward. Take 7 steps backward. Take 7 steps backward. Take 8 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "ed70a4eeac46022871229fb29759a25df5a2cf31407dc0aba78b9a7ad73d663d"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "6982e0ad3a74082754a37ae32fc72b106b85fde4aad6945afbe8db0ff18a788d",
+    "publisher_position": 47,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn around. Take 1 step. Take 10 steps. Turn around. Take 7 steps. Take 4 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "d654e2860ec60918928172c2143e62e9ba0986838807152f4331ac519cf549c2"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn around. Take 1 step forward. Take 0 steps forward. Take 10 steps forward. Turn around. Take 7 steps forward. Take 4 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "52d7e15beb39a31f0a08144c28291fbb95d3b0f9e8a3a54a9bca266f85b2757a"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn around. Take 1 step forward. Take 10 steps forward. Turn around. Take 7 steps forward. Take 4 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "81dcecfe743156517e8996eaba3543a2765cce4abc8f06f26f1ebe47af15edc6"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "27c60ce9c117bec27090448b214e4021a7e8c456753e0fbb075aa45aac47dbe2",
+    "publisher_position": 20,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps backward. Take 6 steps forward. Take 6 steps right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "639b48452d7219ee2ae90289facac7005fb74318f7b5c4c5938f3108ac0bbe0a"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step backward. Take 5 steps backward. Take 6 steps forward. Take 6 steps right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "a6b53ce4b5e64779b4cf1f24716eae419a68468892c279a1b27e198b087224c0"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps backward. Take 6 steps forward. Take 6 steps right. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "5cbe5e8558274ad3ab264cf126eafb37c89a4889a0a1c271cbae9a1429e2b796"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "ac0815cbffa100791fee5f64dc7d6856ccbf8db36fa66ee87d4f4329f5a1b86a",
+    "publisher_position": 16,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps forward. Take 1 step backward. Take 4 steps backward. Take 4 steps backward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "01c5ebd041a2a7ade2d9b9735137b932afd2b5d0a4deedf867355da08cca6ec9"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 8 steps forward. Take 1 step backward. Take 4 steps backward. Take 4 steps backward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "c1b84f50bccb168d5b906f06226044d81e39680674836f07ca975f8c4dcd7a15"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps forward. Take 1 step backward. Take 4 steps backward. Take 4 steps backward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "ee677b48359834676578416c511ad652e4efcf2e9d97ef9d7acf4268cfeed442"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "dcc8d6560e1aeb35da24c50e3ad07acce2fb43fff28c13373cb48b774cb7cb93",
+    "publisher_position": 51,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps right. Take 2 steps right. Take 4 steps left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "ab7b50e2547eccfccfe95f7bb983fc3a1f82ed0f61385d4c04a7d9c4fd94be4a"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step right. Take 1 step right. Take 2 steps right. Take 4 steps left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "34407249e47a04be5dbe3e1214bb17cea9dfc1c574ca7b4a368edbfb5d04f3f5"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps right. Take 2 steps right. Take 4 steps left. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "cd47a4e535a373055f8ebfec32900e841183a020eab4bbbce8a8c4e7f206b18b"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "07ef95ce0a939d625188d22fe2a428e02af34351ebb567b13920513dd4664195",
+    "publisher_position": 221,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 3 steps. Take 2 steps. Turn around. Take 10 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "e559554980d0d40d169f7698c4b61aedf068eecba9a9824f4caee3b8ee32eabc"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 4 steps forward. Take 3 steps forward. Take 2 steps forward. Turn around. Take 10 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "8d845e9544a8c42ade0edb505fff22c6ba4c25e9ce08b24df015a3a82a02f05b"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 5 steps forward. Take 3 steps forward. Take 2 steps forward. Turn around. Take 10 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "232d520f9a9be63112be9ac63b6939437d550c4a85106cb00eb529e4c75ee4a0"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "0afb7f7b9d94f210f9f9e95a692a7b3105d05b6a7e22b16e67c004c0e5d7396e",
+    "publisher_position": 144,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn right. Take 5 steps. Take 4 steps. Turn around. Take 9 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "078a42778b2d0c52494b5fb4975398df7ae384bf75498a755fccb754e120049a"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn right. Take 1 step forward. Take 4 steps forward. Take 4 steps forward. Turn around. Take 9 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "b23d07a12421ce38574535be2892f0596ee53d7447414989f30380ff01120fb9"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn right. Take 5 steps forward. Take 4 steps forward. Turn around. Take 9 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "35fa2c9a589398e3f01526761abfef3d646382f61ce43a6cbbc633b52141bcb3"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "b2e5deee84ddd541c28d7ad00206cb63ed02a32a9bb61bfafee480a4353cdac9",
+    "publisher_position": 27,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps forward. Take 5 steps backward. Take 5 steps left. Take 5 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "480a66b8313c583a11b8354d765990a4a2f3bb79279cb86d5f6e50f4f17b1845"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 7 steps forward. Take 5 steps backward. Take 5 steps left. Take 5 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "0e6c917a61cbaf98f8d7557e65a13721262dcfc3723ffff8852833b444c8eb63"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps forward. Take 5 steps backward. Take 5 steps left. Take 5 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "5e5bd9ba85c33c8347cf7efea78cf49c3d3d5f1a1a3a1e82b2c2c1a727429ea5"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "6ce27861881be325cb827b77ae5f15cfc2fcb0bbf9c0957ec58ca1f617a539c6",
+    "publisher_position": 35,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps forward. Take 4 steps backward. Take 4 steps backward. Take 5 steps forward. Take 7 steps forward. Take 10 steps backward. Take 1 step backward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "c651eab747afb61aa8154c6b56f75ed39256dbd195330d3a5ced49c45170c517"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 6 steps forward. Take 4 steps backward. Take 4 steps backward. Take 5 steps forward. Take 7 steps forward. Take 10 steps backward. Take 1 step backward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "c95223fd8bf487940df6b493e7e520a332204f52e8ba173c248f141504590276"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps forward. Take 4 steps backward. Take 4 steps backward. Take 5 steps forward. Take 7 steps forward. Take 10 steps backward. Take 1 step backward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "178351b962cafe560d188fa7fae1ff22a5248585dc5095c3ee8c590f80063e39"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "ca386a7cb7833c2b8f9909843a43f15f22c8006196b0077e596aa12936dbfe0d",
+    "publisher_position": 122,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn left. Turn around. Take 1 step. Take 6 steps. Turn left. Turn left. Take 7 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "c00a95d2eb67d05d6ffc5d0944e405d7a39286c29084f8b7b30dc43dbe845e17"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn left. Turn around. Take 1 step forward. Take 0 steps forward. Take 6 steps forward. Turn left. Turn left. Take 7 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "45fe1b7183699086125f5d4adf876c1feb7333ab44381b95a1c9342d84b65107"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn left. Turn around. Take 1 step forward. Take 6 steps forward. Turn left. Turn left. Take 7 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "94d932b75e0ad35e37fb41041986c1e15685a2382f2cde8592be67b5b263e2e0"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "d4f663b82ef7145872137bbd4eb30810048f8b0ac7387d17b1a3189e86d5026e",
+    "publisher_position": 213,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps left. Take 3 steps forward. Take 1 step right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "1a79c0946509409821fc6ac5eacb20ae803afeefb57149dcee139643e74ec722"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step left. Take 3 steps left. Take 3 steps forward. Take 1 step right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "a05205e0c2e0888f43fc6cdec8a35267748901827d2819a1fa11419b5332021f"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps left. Take 3 steps forward. Take 1 step right. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "b79f6f3fd75cc3f9a8cd3dea92585002d946665e5cc4354025c484e235d47c99"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "c75094c658d98d8d374c2164b1e976eee5c4628c004b12e6583708f256e836b7",
+    "publisher_position": 9,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps backward. Take 9 steps forward. Take 4 steps forward. Take 2 steps left. Take 4 steps forward. Take 6 steps forward. Take 10 steps backward. Take 8 steps right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "c91e8a92d79aa8d4afe92124dcb9d2fe959f4e1434e32a986e2ed89e0d6d237c"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step backward. Take 7 steps backward. Take 9 steps forward. Take 4 steps forward. Take 2 steps left. Take 4 steps forward. Take 6 steps forward. Take 10 steps backward. Take 8 steps right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "ffcb5a9147d13a3ea3a9610886a109b4169fd3fd282fc3c93078eb39329f2ff2"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps backward. Take 9 steps forward. Take 4 steps forward. Take 2 steps left. Take 4 steps forward. Take 6 steps forward. Take 10 steps backward. Take 8 steps right. Take 1 step left. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "1b914f2d77612010f6e0391d358e89bf819709df6be1765a86b4c218529cf613"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "811d50e59cf8bb1cd76821bb80d16c5a648d974894a42e4b6833e1416b143e62",
+    "publisher_position": 82,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 8 steps. Take 1 step. Turn left. Turn left. Take 9 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "c39722759b8f0bf81f80b7f192cffa0a5ed38953f30a47c9d17a3db0e21f919f"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 7 steps forward. Take 1 step forward. Turn left. Turn left. Take 9 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "1c1b39256338e2df8a3a4e98c0a51fbed08bef91f246cf42d957d24ebcdfe265"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 8 steps forward. Take 1 step forward. Turn left. Turn left. Take 9 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "4b7933b225b1bfd5a400eb0b5f74fbfe1e803e79c59bec43ccd6d6085ca333fb"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "e2341469b82b9ea6697aa9a2a47459d8102d5d7db8260ad040e4a6bb63630667",
+    "publisher_position": 159,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Turn around. Take 1 step. Take 9 steps. Turn around.\nOptions:\n- Yes\n- No",
+        "input_sha256": "63c3f4907a0474b0886db51b0d9eb495d607795c9357816d735ec374dcf33f42"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 9 steps forward. Turn around. Take 1 step forward. Take 9 steps forward. Turn around.\nOptions:\n- Yes\n- No",
+        "input_sha256": "3f9be91a1d02cc3f4ff7787e5ded48dc868ffb4463dcfa4faffad57977ba33c3"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 10 steps forward. Turn around. Take 1 step forward. Take 9 steps forward. Turn around. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "898721f5c70272f123e9369c7c4fbfdbbe201883ec92111d74f6512b9125a7a0"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "7928c8b5bac8bbabd09ffdfbad022ecbe5f89fa590f521e129dfba7c710523c6",
+    "publisher_position": 150,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Take 8 steps. Take 10 steps. Turn around. Turn around. Take 5 steps. Turn around.\nOptions:\n- Yes\n- No",
+        "input_sha256": "4c368ba7d5c89f51ea96f3a94773a13251d9c7f87c5bef407eab206cdee81c0e"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 6 steps forward. Take 8 steps forward. Take 10 steps forward. Turn around. Turn around. Take 5 steps forward. Turn around.\nOptions:\n- Yes\n- No",
+        "input_sha256": "99e9ac1db0d31fd5928c208d657ab10ceaff67b59e5a85059f7a68521d5d6e7b"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 7 steps forward. Take 8 steps forward. Take 10 steps forward. Turn around. Turn around. Take 5 steps forward. Turn around. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "5ac236c02395f5c1259d66bbb37cb8dadabbf687bdcf9ff81015eeef07b78174"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "ba20df7f99b4c78b825ac1f4195f27e16908d3eba4da3482fe9651b4cf143226",
+    "publisher_position": 44,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps forward. Take 7 steps backward. Take 10 steps backward. Take 10 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "5f3a50b306edb58983f741f90b0b2aec1e6e5f85612f2565f18335a81889a2b3"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 6 steps forward. Take 7 steps backward. Take 10 steps backward. Take 10 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "8971fc9987d410b44b65f80550f29d39bc0e2de1319c505f6f2bad25e69cb003"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps forward. Take 7 steps backward. Take 10 steps backward. Take 10 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "7e58b36ca1ffe121010d7c9d33e74e35f4ab8ecc3240450e9647eae53209711f"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "4d0416bcd103feea63a94e20c01a4e7f84efa8c30180e1abdfb1eb2d87d6762f",
+    "publisher_position": 249,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps backward. Take 10 steps right. Take 4 steps forward. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "eb53fe2637d0b21de34bacda5379d4bd6826e16f6d2d2d79f1a60d68ea412f08"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step backward. Take 6 steps backward. Take 10 steps right. Take 4 steps forward. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "07591838f002effe30b35a76477b9fa12cd3ee0b8229d750e5c3d84753a9f5de"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps backward. Take 10 steps right. Take 4 steps forward. Take 1 step left. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "b92e8d5e86249de09e142b311fa6a89e8e89afbb6ab6b0614a0998f6ad6f5a6b"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "b6823506b6f6a011f6919f00a159f6d50f9d3b6f3e387adbfaab8fac7fff618f",
+    "publisher_position": 177,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps backward. Take 8 steps forward. Take 10 steps forward. Take 8 steps backward. Take 8 steps right. Take 6 steps backward. Take 7 steps forward. Take 8 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "884ac29d394dffab66d00a6964a438c2b50b657c3851ea11fdff019179b72b88"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step backward. Take 7 steps backward. Take 8 steps forward. Take 10 steps forward. Take 8 steps backward. Take 8 steps right. Take 6 steps backward. Take 7 steps forward. Take 8 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "a4de8998b5274bfa55dcc7fb2b4fbfc7b8c775c789f779f3fb9a492e320fc897"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps backward. Take 8 steps forward. Take 10 steps forward. Take 8 steps backward. Take 8 steps right. Take 6 steps backward. Take 7 steps forward. Take 8 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "718f7051e59a6a2d9ae6d44453aac07688bc0617034fb1a9ce3be7f02a167e2a"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "4476385891e06d9a9e288a33cc56bc2208e864eaa4a89700165e340952270c8b",
+    "publisher_position": 132,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps forward. Take 2 steps backward. Take 4 steps right. Take 7 steps right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "6bda34824d6396ea6ebbc1e048ee3055c09ad52490c6ab66b8976c688cec1a63"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 1 step forward. Take 2 steps backward. Take 4 steps right. Take 7 steps right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "33b0606600ae1dca091307b098a3da75be60fbddeed01138342be4b40d0a85f8"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps forward. Take 2 steps backward. Take 4 steps right. Take 7 steps right. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "d85767e5b96bb7ae1fc1e9a54e87a5a973b0ed5de734bf8792c9134ec5a18d86"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "5f3bd686b08e2aafca9ca08c06e71f7c351cbddf73b9ba8b33c59b3a53d55b8a",
+    "publisher_position": 233,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps backward. Take 4 steps backward. Take 9 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "3e31614e8358834898ba6522af4ff90d832c172ba866737f098acdd5ceb65dae"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step backward. Take 4 steps backward. Take 4 steps backward. Take 9 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "cfb777bfc435ab66d7f6fae60c5f312cb2f4964e5aa06eae6a97347cd8850716"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps backward. Take 4 steps backward. Take 9 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "cc25e0aa50adf87d5e23668d4290f145398b88545f6fe1e72723451abd5d7d48"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "ea86f3d4790d583e046604cb69d3cc6b000d92243a8ad85f4b44ad33df7dee8b",
+    "publisher_position": 186,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Take 10 steps. Take 8 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "b83a6b9a5482bbf7bf0af458f0a33cb9d15f8e95893f11ef7d4244ae2b9617f6"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 1 step forward. Take 10 steps forward. Take 8 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "cafe794600da6108123f96c9900acf33bfb08b9bb569b6a9053406fa81728b6d"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 2 steps forward. Take 10 steps forward. Take 8 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "5c6e149d9b819577b11472d6291fb50a1f09340e5e32cfc35e13ae72fa16ffa5"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "839bce42ba84e356a67122c37051b755087fff6a74efa98c2e25cb6530608192",
+    "publisher_position": 65,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps forward. Take 3 steps backward. Take 4 steps backward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "b79c2cd99ce256aae753541b0e13641724a5dfa2aae01321367a8e3a8de506d8"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 6 steps forward. Take 3 steps backward. Take 4 steps backward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "6e34b9c38287e50884d68b416d86c0361312b9ab6e627d60ba3df3bc654801d5"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps forward. Take 3 steps backward. Take 4 steps backward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "adb7f09bf66c843be9a80b9678fb86bcf80540bd467c2486c62525fe4c18a833"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "d629329c023a7b5556c71c66dded2bcb98881b1c896f070c8ddd353bee7b1a57",
+    "publisher_position": 130,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Take 2 steps. Take 3 steps. Turn around. Take 4 steps. Turn around. Take 4 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "51ea09326ce06f39e3dfbe4abdc74569ed754ece07483dbceff1e1566cab6e45"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 9 steps forward. Take 2 steps forward. Take 3 steps forward. Turn around. Take 4 steps forward. Turn around. Take 4 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "c9125b263a04dac28b365ec588d669897101ddd6e1c7a67ffbfadb284eef8977"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 10 steps forward. Take 2 steps forward. Take 3 steps forward. Turn around. Take 4 steps forward. Turn around. Take 4 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "d6e1b9e699020fd5500c727be3512e9aa1c03a197bf4313b88bf8a833023c7ba"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "21cfc94cb2b5b5dff38c996049636063037bbe1308a82afb79eb7a1246008f7c",
+    "publisher_position": 91,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Turn left. Take 9 steps. Take 9 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "259f9fbeace3fc681e9efe529f05d49ac8b28f0544a45be2e3925817066e4b0d"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Turn left. Take 1 step forward. Take 8 steps forward. Take 9 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "658a03b11cab67855321b53c27f895479f029970a53547f6145b6e6c3ccf6e26"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Turn left. Take 9 steps forward. Take 9 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "90aa9cfe4d89bc6912643f1a8863750f46d86428d09e93b085de4624881081ab"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "e1963265c80ccda42be6a249e571e56eabc05a8f7436f974ae8c4b2dadbe731d",
+    "publisher_position": 26,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Turn around. Take 4 steps. Take 6 steps. Turn around.\nOptions:\n- Yes\n- No",
+        "input_sha256": "0a4ef9ae4418a95e1fe7190f46c7bbbee8cd52d667333dd1d941af6a3e5d2a6c"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 9 steps forward. Turn around. Take 4 steps forward. Take 6 steps forward. Turn around.\nOptions:\n- Yes\n- No",
+        "input_sha256": "331ddf73b2d84c6fbb4808b163b9170c6c43a5c632637b72563c4d1547474413"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 10 steps forward. Turn around. Take 4 steps forward. Take 6 steps forward. Turn around. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "bb079d13272c9af7c9fae18198122366f31ddc270e3de411e3ff101b8ffb5539"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "7c40f7df277f8ee0748ab812af4befdbd4438ccc076ff5f6032fa5f3a5eb0ff8",
+    "publisher_position": 234,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps left. Take 1 step backward. Take 4 steps right. Take 1 step backward. Take 8 steps left. Take 6 steps left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "a0bd64be21e86b949ed9260431f5a3901f142328a7a9fcf0238391bc000ed6b3"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step left. Take 4 steps left. Take 1 step backward. Take 4 steps right. Take 1 step backward. Take 8 steps left. Take 6 steps left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "cf0f53a38b6ce18db85f4db64cf6e340bf1beab87719cf59046ab0b5987fadfa"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps left. Take 1 step backward. Take 4 steps right. Take 1 step backward. Take 8 steps left. Take 6 steps left. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "961ed52845d5e6b753df87648edf2f85b03b6871dd23ebd093ef4c4436afcb51"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "a152d9bc4d3f796e592d4679f3b251502994c5d04c96ff71e43b7293125d2d29",
+    "publisher_position": 33,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Take 5 steps. Take 8 steps. Turn right. Turn right. Take 5 steps. Turn around. Take 2 steps. Take 4 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "cffc26477a9ef006ea5e0b8d29d1777e356e4e19b6eac9d65a722745ba5d7ea5"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 2 steps forward. Take 5 steps forward. Take 8 steps forward. Turn right. Turn right. Take 5 steps forward. Turn around. Take 2 steps forward. Take 4 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "9f9599fcc9a25b5a54f15687309f3a96a5a2b19eaf306a42332d12aab152c698"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 3 steps forward. Take 5 steps forward. Take 8 steps forward. Turn right. Turn right. Take 5 steps forward. Turn around. Take 2 steps forward. Take 4 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "4b059a723e830d7bb948838bc7333729de9c0bc61fefe4f89632b2aeda9d987f"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "9181affcf5cd694ae33119e8fbc508797f169f1ddb29fc59fb7276f4c41af3ba",
+    "publisher_position": 43,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Take 8 steps. Take 7 steps. Turn around. Take 6 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "596f7d4f4a249708af7464466dfa4d17d6dd77c9ed5abe9adac33299bbbae4d9"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 5 steps forward. Take 8 steps forward. Take 7 steps forward. Turn around. Take 6 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "9cba4a28ab282cde6dbfc0359a60cc92d00aa6fe42c1e980faaea0edd03781bd"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 6 steps forward. Take 8 steps forward. Take 7 steps forward. Turn around. Take 6 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "38401d89986a5bc6cffc2c50e78032f360787ac87dddd47886aac957f46467cd"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "f7e008d3da53ddf9f5f4e1e4ec06a946ee14b234ca90e5754ecf465287efb6f5",
+    "publisher_position": 169,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps left. Take 2 steps right. Take 6 steps right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "485cc482b9537f6345f71644be9e9ac85041cbf7f424c8a3d19ca15813e3add2"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step left. Take 7 steps left. Take 2 steps right. Take 6 steps right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "c28b8229b47d15a1dee56cfaefd00d800b533d21e033e4bc3015584866f6f86d"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps left. Take 2 steps right. Take 6 steps right. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "b1220d8fe6dfeeb2ad8dd374f6554de64ee129398b35f15de89fcf4d162f6636"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "22c922cbcaaced58da211e75799bc47543658172952613333781f084bf389a52",
+    "publisher_position": 219,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 1 step. Take 7 steps. Take 1 step. Take 5 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "f6379fe6cf963aef64ba3fd73f4244982b1379811c31d8a62b216439b0f4bd94"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 1 step forward. Take 0 steps forward. Take 7 steps forward. Take 1 step forward. Take 5 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "ab96e10e5148cf51dc5d5fa27e5a31eabb483d49bd689c89b8dc38f26e88be8c"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 1 step forward. Take 7 steps forward. Take 1 step forward. Take 5 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "9bfa5e80dda00ffe7c09ddc49238140510d5074d56d5fdb423a798461cae7d75"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "83fb708787d356e33173015dc4e0584094960c990c0bb71211784162636b7289",
+    "publisher_position": 30,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Take 7 steps. Take 10 steps. Take 1 step. Turn left. Take 7 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "73762c7afc371be0a9422caee8406e92f8920e64f9580bdaa0ff9e65ef092dad"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 6 steps forward. Take 7 steps forward. Take 10 steps forward. Take 1 step forward. Turn left. Take 7 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "ec3ffc1e25fd1043606c4058936dd9c7a2032eec1c51d61770ee46684e37483f"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 7 steps forward. Take 7 steps forward. Take 10 steps forward. Take 1 step forward. Turn left. Take 7 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "8363d04db50b96fd867f0d7cddea071fe24b03910e1e6679d40ccdc150eca5bb"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "8d6ff3b84da32e7b3207204eb2b0f291bf84f97a1441803ea34c1fb5da12ef7a",
+    "publisher_position": 115,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 8 steps. Take 2 steps. Turn right. Turn right. Take 10 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "a634d2f2b25e790c9f75f9e2134663ffb35ae824082f15e37bda2a5aeba66c32"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 7 steps forward. Take 2 steps forward. Turn right. Turn right. Take 10 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "bfc8fdf1ae4d4263d932c6269b48cd55332ad22b3b6a9be6a23e24d2dd0e84c8"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 8 steps forward. Take 2 steps forward. Turn right. Turn right. Take 10 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "cfd3b2dc38331b821786d575c362f52caeeb38f386f5f1d501bd83dbb0e0df98"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "cba06e8586fd766447685759002777af16c1d207e57eb080e025dffead4ea2d4",
+    "publisher_position": 93,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Turn around. Take 10 steps. Take 2 steps. Turn around. Take 5 steps. Turn left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "be5ac9381d166bee1e6ec451a3665ad41680c8d8ca9dceafe290c2318039323e"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 6 steps forward. Turn around. Take 10 steps forward. Take 2 steps forward. Turn around. Take 5 steps forward. Turn left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "8ff0ace29ee43a73430bcfe3516443d1ab2a8ada281901aefaf7c65fed93d3ef"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 7 steps forward. Turn around. Take 10 steps forward. Take 2 steps forward. Turn around. Take 5 steps forward. Turn left. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "17706b60ec69c3c3d8aec4c4c8d91acff4b280f923dbbdd96f4770d3b038fe81"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "63837882fc27333c755d7606e15df365068c666b2486f5e7d5f3a8d25081bb1c",
+    "publisher_position": 226,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps left. Take 6 steps right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "111a3691763b7e0de49155ef3a4f018c430dbb3bc5f987deb20b54395f390750"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step left. Take 5 steps left. Take 6 steps right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "20850c30b926feb74423ca4ccbaf4b437451c424f2508faab717d47d3b22e4cf"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps left. Take 6 steps right. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "3b75794023f67d5bd60ea2bf05fe0ce4db33a4500c93dc70a2ee2486d6b9b2dd"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "51311056f25c1a0cd597294accecb3191794e149f507864273ec788a9e5db3ab",
+    "publisher_position": 89,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Turn around. Turn around. Take 7 steps. Take 6 steps. Take 5 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "1277255427f22a77304af6692c59c56b0e3c168fa92f273e026cc3e34136cffc"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Turn around. Turn around. Take 1 step forward. Take 6 steps forward. Take 6 steps forward. Take 5 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "4f7616bda27038128fdf28b1bde5b1849a62c3824730abb519c9b9f6ccc6f2bd"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Turn around. Turn around. Take 7 steps forward. Take 6 steps forward. Take 5 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "e3abe81b1bfe52c9113bdec6d4a18d68e6173ce6d5cc038b9475e8b39272edd5"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "95a069499a0ac1ca08b62641e9a19c33a70d70572028616e5381eecff32a2f6c",
+    "publisher_position": 133,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 4 steps. Turn around. Take 10 steps. Take 8 steps. Turn around. Take 2 steps. Take 7 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "d852f3ed6d64125f1b5b3851614160df097234e3e688d289aff39fac29631614"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 4 steps forward. Take 4 steps forward. Turn around. Take 10 steps forward. Take 8 steps forward. Turn around. Take 2 steps forward. Take 7 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "475542bb355a76a28ffe59fd21bcdc0e19162dfe037866ea56b56e2ebe6e97ac"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 5 steps forward. Take 4 steps forward. Turn around. Take 10 steps forward. Take 8 steps forward. Turn around. Take 2 steps forward. Take 7 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "10c9fe6fbd5cfa34decc29e5ea40ead11013cbe6c7e260fb7428c285d60cfe65"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "3a2a24887535f14aacb79c0d569420ed712939ac61f5df96748da3fe77576765",
+    "publisher_position": 141,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 10 steps. Turn around.\nOptions:\n- Yes\n- No",
+        "input_sha256": "06fd2604f9c3b05c6e63ce4bfec551a11d28303f9fa11025a360df2d6a23f568"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 4 steps forward. Take 10 steps forward. Turn around.\nOptions:\n- Yes\n- No",
+        "input_sha256": "62bc03455a2cf1b40bb3374e12ae2da1c367149d4054ecdb70057bd4e0ebaa77"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 5 steps forward. Take 10 steps forward. Turn around. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "199f62cfcf14f06b8942dcd3e0a5a91f98d5d0a8d5ed04b3bcf3ad12aed905ec"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "8befd0d585bcc9d934bf0ec69594fa315387b7f17eead3430bb5f922673f3765",
+    "publisher_position": 106,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Take 2 steps. Turn around. Take 4 steps. Turn right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "3e47dd7c3d8053974cc40364896058d8a0af38b75e3faa828040ca740413fb02"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 1 step forward. Take 2 steps forward. Turn around. Take 4 steps forward. Turn right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "2f57a7fa5ea13506b7e0752b177f7686051f80ca7d1278c6137e92a4f3fb7dd6"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 2 steps forward. Take 2 steps forward. Turn around. Take 4 steps forward. Turn right. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "c27debd5f0b230bb6ceaf57c06c53bd8b68f2ef62cc1dec8d8da5736c7ba0df3"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "d12a9d31f4a85b728602b78ff0618a238a1918c09752c5971be34d955f65597a",
+    "publisher_position": 200,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps left. Take 10 steps forward. Take 9 steps right. Take 10 steps backward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "cc719908dfd8408a61ef18e2963c8715fb6c9ee5d440bd243c033c3c6550b2be"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step left. Take 8 steps left. Take 10 steps forward. Take 9 steps right. Take 10 steps backward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "27a3e2355481411ea99a93559ca2ce05c4543754ee46ff42d6dc24968354aef6"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps left. Take 10 steps forward. Take 9 steps right. Take 10 steps backward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "c19327d640c120d5896f62aeed716251ac5dae5d964beef1e33cde979b493929"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "a2e9fc553380a1acf8f6d6161a34f72aaa654042c6fcdf313e2435bb7169641b",
+    "publisher_position": 162,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 4 steps left. Take 6 steps left. Take 10 steps right. Take 7 steps backward. Take 5 steps left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "7a6a485488794db9c14ef890129eafd08f435f3ef86ffb6b44bbc2efd52d3cda"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 0 steps forward. Take 4 steps left. Take 6 steps left. Take 10 steps right. Take 7 steps backward. Take 5 steps left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "be27936f5c484026552becf63f6eba7650b8f9eec2fe0c3b4a24c5e958e56cb8"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 4 steps left. Take 6 steps left. Take 10 steps right. Take 7 steps backward. Take 5 steps left. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "53cdf9817f678401b2e4bcd0f3f4041b7b2f8dd8e69a36e00797b24d99765f6c"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "79b96c353a735d559248f62934bd3eeca632080d3bcf459414629235202c025e",
+    "publisher_position": 34,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Take 8 steps. Turn right. Turn right. Take 1 step. Take 7 steps. Take 6 steps. Take 1 step.\nOptions:\n- Yes\n- No",
+        "input_sha256": "c891a6ee5da8bab2205d24fc624741601e1d7f7e55ba2cb9158176571b710571"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 6 steps forward. Take 8 steps forward. Turn right. Turn right. Take 1 step forward. Take 7 steps forward. Take 6 steps forward. Take 1 step forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "faac0990c8c58f72aa1e7bed5dd01cbed6da11720f290b43bc45f344990e82f2"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 7 steps forward. Take 8 steps forward. Turn right. Turn right. Take 1 step forward. Take 7 steps forward. Take 6 steps forward. Take 1 step forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "24204dc4a11189394a82b819f79b4d0432ff40994eb67b672a563ae5cae57d75"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "33be849bbce7497fa911776b3cab74da096f2af3855fb3028f20529994786f1f",
+    "publisher_position": 191,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Take 3 steps. Turn around. Take 4 steps. Take 1 step.\nOptions:\n- Yes\n- No",
+        "input_sha256": "b52be8eefbaf384f8d877f29e9b1b60265f87bb992ad296bbf78d9e55b1f7a27"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 1 step forward. Take 3 steps forward. Turn around. Take 4 steps forward. Take 1 step forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "4b7ae0bae22aa0c31983fa36b0cd274b38f1739c974d5117ce2f056b18068bc7"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 2 steps forward. Take 3 steps forward. Turn around. Take 4 steps forward. Take 1 step forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "4beed34ddea48184d73d070287d8be5a228093cfe1378221fbf85f14184bb057"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "41d15e9d8cf7a947c64008e0e1d37f2e07e59a18e581f80f86aca3c8d5e5dbde",
+    "publisher_position": 205,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn right. Take 7 steps. Turn around. Take 7 steps. Turn right. Turn left. Turn right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "6def7fd2bc758e4554be219437a2f9f2cc241a466dcd520af4049bb5df12b1d3"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn right. Take 1 step forward. Take 6 steps forward. Turn around. Take 7 steps forward. Turn right. Turn left. Turn right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "104e453fd2385be73c1e5b0e42bfa812f28b1532c9ae400e0b9698efb8ca855a"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn right. Take 7 steps forward. Turn around. Take 7 steps forward. Turn right. Turn left. Turn right. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "6288260fc35b20902a77234096bc5bf632d998417200a510e3ba92c46759fe4e"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "d870707ae7942636abad1cbf533301d58f1943ad8d3f65bee1cb9550f2c0ec3a",
+    "publisher_position": 143,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step. Take 5 steps. Take 10 steps. Take 4 steps. Take 4 steps. Take 1 step. Turn right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "bf658eaab610e009ec4fd14c54d74e6aeaa88882b1a34dad245c268c8b56aacb"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 0 steps forward. Take 5 steps forward. Take 10 steps forward. Take 4 steps forward. Take 4 steps forward. Take 1 step forward. Turn right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "8df123f2c974b320a58683c02161c768b7cf6c1a48dace1906d8cc9ad7ad1cc8"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 5 steps forward. Take 10 steps forward. Take 4 steps forward. Take 4 steps forward. Take 1 step forward. Turn right. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "8b68cd5ea8417bf6aa7a76585bc77d092f92c5db5a180c5b89b83b0798b05ff5"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "2d8ae3ea135d318c4778a21c5f9f7bbdc49fc3b80eb78ed3bc46b9edb5d85193",
+    "publisher_position": 85,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 10 steps forward. Take 6 steps backward. Take 7 steps backward. Take 1 step left. Take 10 steps right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "c4a81d018bcbb70ceb7447afc88c8ac2ccdd0c5dfe21129c8d8c1abfc622a5c8"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 0 steps forward. Take 10 steps forward. Take 6 steps backward. Take 7 steps backward. Take 1 step left. Take 10 steps right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "e587794cc94a2b6f3962ab4bdfc6a8bdfc9840206800fb9e31a3c8e284ed665e"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 10 steps forward. Take 6 steps backward. Take 7 steps backward. Take 1 step left. Take 10 steps right. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "396b6e31940b139ee09111cc7a98be0515ca6cd08466f0ade02e15a8e0651313"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "b94254c6b25238b591c17f8de2483f5515c20e96d937fb942f72103e64a12e4f",
+    "publisher_position": 40,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps left. Take 6 steps right. Take 10 steps right. Take 2 steps left. Take 5 steps left. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "04d435ac1464a831d4f46bc42a10911ddcda4b3bc50ebf12b66586c79ececdf6"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step left. Take 7 steps left. Take 6 steps right. Take 10 steps right. Take 2 steps left. Take 5 steps left. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "c3ca291d0c9f9aa4fb3fc6648cbbd1c0203bbd4539cb25aa4f62d2f1a3ed9675"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps left. Take 6 steps right. Take 10 steps right. Take 2 steps left. Take 5 steps left. Take 1 step left. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "bd6127c7265051f42b6df227538bced1c3f6991d97f8bdf9a2b0bac74ebbb155"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "28d1046f45047ac8907ad020a695b6967cc8be21aa5ea1b433aabd665016a0b2",
+    "publisher_position": 148,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step. Take 5 steps. Take 1 step. Turn left. Turn left. Take 9 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "a9510dfd70e9a3d3a9f2923a5158c69cd621f108de4a3049c8d7a0cf8f8c583a"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 0 steps forward. Take 5 steps forward. Take 1 step forward. Turn left. Turn left. Take 9 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "507b4eaf9e733390a9a968e9157671758b5de29077ea4c98838b72fd6d086d2c"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 5 steps forward. Take 1 step forward. Turn left. Turn left. Take 9 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "ba533e258012c34ee94b0cf9ec8f6ce90a4028f44da75b9ba78b9cf2f39faa46"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "901fdb302c23c461b6dc8fc384498ef32881383cf92684bfdb681cfaae81be51",
+    "publisher_position": 2,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step. Take 10 steps. Take 4 steps. Take 1 step. Take 10 steps. Turn right. Turn around.\nOptions:\n- Yes\n- No",
+        "input_sha256": "e68cfd67d7dde734e9548616a8951279062e34dccd6d5ea33357fa1c481ca072"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 0 steps forward. Take 10 steps forward. Take 4 steps forward. Take 1 step forward. Take 10 steps forward. Turn right. Turn around.\nOptions:\n- Yes\n- No",
+        "input_sha256": "1825c64e8eabef81254f097feb7ac35e6161c7773da374d168ecbb938d6b0132"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 10 steps forward. Take 4 steps forward. Take 1 step forward. Take 10 steps forward. Turn right. Turn around. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "5322adc95f7643b605bf2c5d07f036851619810e6ba3439e6b520c1d1e73ff8b"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "a2d574c3b7d810511a2da3b681ca3b057cacbe20856934c9982c0f8abc892d08",
+    "publisher_position": 53,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 9 steps. Take 5 steps. Take 2 steps. Take 10 steps. Turn right. Take 10 steps. Take 8 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "87db2494f977ba231de367de694791e2b2a731ae5eed4174abadaab2344d0f60"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 8 steps forward. Take 5 steps forward. Take 2 steps forward. Take 10 steps forward. Turn right. Take 10 steps forward. Take 8 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "1dd1cfbbc6ec722c77cca71ffdd66469f506beb98fe1201cc403b544db369880"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 9 steps forward. Take 5 steps forward. Take 2 steps forward. Take 10 steps forward. Turn right. Take 10 steps forward. Take 8 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "33abd76cc97f6dd3c93d42c377cbda21d32172f1c20067484f19c0bb46ae7aa4"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "00bc230dba30f3c14b9417354eff0584fad3fa2fbdb16c6a8f25dfdabf4f0896",
+    "publisher_position": 125,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 2 steps. Take 8 steps. Turn around.\nOptions:\n- Yes\n- No",
+        "input_sha256": "873c49fd7a947130a23a08eb2c7c4cb1df62637fef2a59db8d6b2d8b6d8c01bb"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 1 step forward. Take 1 step forward. Take 8 steps forward. Turn around.\nOptions:\n- Yes\n- No",
+        "input_sha256": "64b358843e7ad47902eddd07ccfe6440c6111a1b33ec77b55cefb4860d703f2a"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 2 steps forward. Take 8 steps forward. Turn around. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "fa68222d34e102e5563318c06cc53cd90b2ce49a8e21b0d2c2cbf150fe535ae2"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "e9b1d17d743afb47378edf3d4247866e4807db24735f85acde921712a5a462ef",
+    "publisher_position": 225,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Turn around. Take 4 steps. Turn around. Take 4 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "cdf86a21468912344e54c5d44b8789aee0d08959cf05f8c59a6233d65f97d8e6"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Turn around. Take 1 step forward. Take 3 steps forward. Turn around. Take 4 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "481a325b2892a39dc39a0235950f15bb878e41a86f2f85da7fd8ed125b37b80a"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Turn around. Take 4 steps forward. Turn around. Take 4 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "4fb9e7b39dd441f6763d9b4dcc987b382740132a65fd2da68c0fc6139cf2cc76"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "5c5cfb47b2522a74255fa7c87823ea0feb41ce7d251b033dfabf61c11eadee62",
+    "publisher_position": 120,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Take 6 steps. Take 5 steps. Turn around. Take 5 steps. Take 3 steps. Take 4 steps. Take 6 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "350849d0d3985042bdc31400f8f6afc4270ab104d28f900b11f53e6189d813f4"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 6 steps forward. Take 6 steps forward. Take 5 steps forward. Turn around. Take 5 steps forward. Take 3 steps forward. Take 4 steps forward. Take 6 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "cf8e9e9264ca36f23878ec9fe9d9dd1dd92a8f98284cab0290d96b7ff2c1866c"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 7 steps forward. Take 6 steps forward. Take 5 steps forward. Turn around. Take 5 steps forward. Take 3 steps forward. Take 4 steps forward. Take 6 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "0f25f863531ba4c6074a3016ebc035df71c24ce89c664a99f190bf507abdd7fb"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "a226a7880d19a20294b12948105e08662fa5ccc84a8a86f4bb439b7db9d9566b",
+    "publisher_position": 189,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps left. Take 9 steps left. Take 8 steps right. Take 8 steps left. Take 3 steps right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "b2322e1bb26d50108ac7c43da1934c26e62630887b3e56d19a19fdb505bc1e65"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step left. Take 7 steps left. Take 9 steps left. Take 8 steps right. Take 8 steps left. Take 3 steps right.\nOptions:\n- Yes\n- No",
+        "input_sha256": "c0209635b1b39fd3cd8b6025419559c7f5c1b8c3584ddf7459bea9bf45c7f9d6"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps left. Take 9 steps left. Take 8 steps right. Take 8 steps left. Take 3 steps right. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "6ea9f7ba8af15df9ce8cf09782c851c101a283dd66d64390ba922e8d1811eefe"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "f67a12c057eba45b0063d08f3495db3c65f858d0af4b3a6115068890c9af0fb3",
+    "publisher_position": 39,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps forward. Take 2 steps backward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "a31ced267bbbaf4a9889881c553f8a0615d33b8701e6658dfba830f23c122fa6"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 1 step forward. Take 2 steps backward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "a993a3d512326b80b5d9cbb78ed481bff74cebb372fa601a60f113f45560b229"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps forward. Take 2 steps backward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "e689794374c3a0de37707920c1ce5f1c475bfa231346f2d2b2b9a26b673c7a90"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "b5fadeeff4e8c509b3fcd96bf44b607e2db82e54706c9fb8ee9ceb3d63a7aca8",
+    "publisher_position": 78,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps right. Take 8 steps backward. Take 1 step right. Take 7 steps backward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "035041d2ad500437a070379cf38a38e86c3172ab25c258407fde9a8c34d0ffa2"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step right. Take 4 steps right. Take 8 steps backward. Take 1 step right. Take 7 steps backward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "1b82f67f273170c56fc613b20c5f7415904045a55efa5eb5dd44068d1bcf4f90"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps right. Take 8 steps backward. Take 1 step right. Take 7 steps backward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "38453ee7b326dbffeaef4439b44586b00ffbd5c33a917d69707d8a5d85704043"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "f7307ef67abdebd7ac82c44bb6a460909a6f38df116f52ca9f6b5a458884be0c",
+    "publisher_position": 238,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 5 steps. Take 7 steps. Take 10 steps.\nOptions:\n- Yes\n- No",
+        "input_sha256": "6a5b70035a12f8948b7b2bbb6943cb1ac011c6fcc968f356ac654858be5e95bd"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Take 1 step forward. Take 4 steps forward. Take 5 steps forward. Take 7 steps forward. Take 10 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "e6cc53352a4a0aff1e93d2e7698f36257ddbd88cea4d7b382e029e83b9a10256"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Take 5 steps forward. Take 5 steps forward. Take 7 steps forward. Take 10 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "28af62072c703ab54d7c2992eac03ec9cf6ccb6f3152507d6a1109be88802786"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "1f22736deb26ae9f3ce05b413df69209ce5d3b86e7bf7ef121abb54db2a40bfc",
+    "publisher_position": 99,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps backward. Take 2 steps backward. Take 1 step forward. Take 6 steps forward. Take 3 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "565fd7cb84c01c611ae9f1707d223710f0717f6e51c0c4ba21e3d523326161c8"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step backward. Take 5 steps backward. Take 2 steps backward. Take 1 step forward. Take 6 steps forward. Take 3 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "619c6e0dea4356d3e40cd38128b088600fd99e86a53d748303045a6e5916cf85"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps backward. Take 2 steps backward. Take 1 step forward. Take 6 steps forward. Take 3 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "b0ce536c5ef6c67f00499e641cce7d290827c061f94dd3f3c96be8549406e59c"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "6bc31a6d151e96b2ce35d447803d56fb972f634cb6f920778a4c9eafa9072f9c",
+    "publisher_position": 116,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps backward. Take 6 steps forward. Take 6 steps backward. Take 7 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "3f45dcf41268eee7b825275d05d8b1af267a69717120ed9ed8605ae7a3664355"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step backward. Take 6 steps backward. Take 6 steps forward. Take 6 steps backward. Take 7 steps forward.\nOptions:\n- Yes\n- No",
+        "input_sha256": "097f65e1d7d1b8aa9fd1629fe3f1ad8067cd2a7d52cd16004796f4a76090575e"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps backward. Take 6 steps forward. Take 6 steps backward. Take 7 steps forward. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "42ef1d3643666cd4521bb7adcfe0edfea31c51b9f29a6487facb1d882c872ab4"
+      }
+    ]
+  },
+  {
+    "task": "navigate",
+    "id": "1a7f462b0ccff28c5b53ffa2ad99ae2de49601d0c3ad5cb9a016c13b53fc1016",
+    "publisher_position": 114,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps left. Take 7 steps right. Take 4 steps right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "0e91258ecd1ac7f51f2db65fa6e2dcc1c86313e0786257dfc012f63bd1353dac"
+      },
+      {
+        "kind": "split_step",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step left. Take 9 steps left. Take 7 steps right. Take 4 steps right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "d95d7a19f7888def8f033eabf54441bf242ded5552459e705baf030df0aa8794"
+      },
+      {
+        "kind": "cancel_pair",
+        "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps left. Take 7 steps right. Take 4 steps right. Take 1 step left. Take 1 step right. Take 1 step left.\nOptions:\n- Yes\n- No",
+        "input_sha256": "03969f80da126c175cb11bc4aa9ae14afedba68a9841a1104aa2d25cb0a6c781"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "9d6e18593688baec49484a013c248396c331bf727bab2b50e902a968fb1613dc",
+    "publisher_position": 147,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Delfina lies. Teressa says Delfina lies. Amberly says Teressa tells the truth. Ryan says Amberly lies. Millie says Ryan lies. Does Millie tell the truth?",
+        "input_sha256": "da01b5c0203974a12dedf962da74bfba50ba6ddbfc9b4423f048e95b3e343c83"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_1 lies. Person_4 says Person_1 lies. Person_0 says Person_4 tells the truth. Person_3 says Person_0 lies. Person_2 says Person_3 lies. Does Person_2 tell the truth?",
+        "input_sha256": "408b5ded880d2c1a726d4e40fccbdb3f219f529a43961f09ef039e55154467fc"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Millie says Ryan lies. Ryan says Amberly lies. Amberly says Teressa tells the truth. Teressa says Delfina lies. Delfina lies. Does Millie tell the truth?",
+        "input_sha256": "81dba89b45fa8be29881b8009f53e917952adc8f648f2e64e927ad9a990f8de6"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "335c66be97b26d0858f5ef02e0432ef161270b8bd3fbdcc443e01765469d4717",
+    "publisher_position": 172,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Antwan lies. Jerry says Antwan tells the truth. Delfina says Jerry lies. Conception says Delfina lies. Bernita says Conception tells the truth. Does Bernita tell the truth?",
+        "input_sha256": "0d3b9d88ca70ac2716f6bd3479afc575669d0e1e81b1a01c2d725c89601f8b16"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_0 lies. Person_4 says Person_0 tells the truth. Person_3 says Person_4 lies. Person_2 says Person_3 lies. Person_1 says Person_2 tells the truth. Does Person_1 tell the truth?",
+        "input_sha256": "297893b34fa0a69aade220e907960c1ab6661ff4b4a96f57ad6ff0cfe03518b8"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Bernita says Conception tells the truth. Conception says Delfina lies. Delfina says Jerry lies. Jerry says Antwan tells the truth. Antwan lies. Does Bernita tell the truth?",
+        "input_sha256": "60e4c9f3f92873d939a01caf95715d7e770396f38ded360c9ece6696570815df"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "ddec44444fdfe8f50d1a14427324031c7b6f36356239bc3cb07078250fa33415",
+    "publisher_position": 25,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Amberly tells the truth. Jamey says Amberly tells the truth. Shalonda says Jamey lies. Antwan says Shalonda tells the truth. Alejandro says Antwan lies. Does Alejandro tell the truth?",
+        "input_sha256": "4f8d8fd1de8ba0a88f70df7f1d2cb81cadb5a3959046711c957259153a363ec4"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_1 tells the truth. Person_3 says Person_1 tells the truth. Person_4 says Person_3 lies. Person_2 says Person_4 tells the truth. Person_0 says Person_2 lies. Does Person_0 tell the truth?",
+        "input_sha256": "e23b2d902c7b60520d0ea7326cb272718f4adf1ab13d795236ee707491b732a2"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Alejandro says Antwan lies. Antwan says Shalonda tells the truth. Shalonda says Jamey lies. Jamey says Amberly tells the truth. Amberly tells the truth. Does Alejandro tell the truth?",
+        "input_sha256": "032fd1df721a97ee9d577ef0ffddd04d2ec289f1c58860601fb5356e566760d6"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "9e80629acbdb73b28dd385de525df76c39d05f5ff57861fecea29efcba9da24a",
+    "publisher_position": 20,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Raymond tells the truth. Sal says Raymond lies. Alexis says Sal lies. Helene says Alexis lies. Elanor says Helene lies. Does Elanor tell the truth?",
+        "input_sha256": "cb2ecfc3479b7c113b8fa0c2e87bdc6c310eac09d68de086296a9a7f5587cdc0"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_3 tells the truth. Person_4 says Person_3 lies. Person_0 says Person_4 lies. Person_2 says Person_0 lies. Person_1 says Person_2 lies. Does Person_1 tell the truth?",
+        "input_sha256": "6525bd41b7c71eb735e592dd7fb5f0bb9ea2418c280754eb13b313f6cc08d8e0"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Elanor says Helene lies. Helene says Alexis lies. Alexis says Sal lies. Sal says Raymond lies. Raymond tells the truth. Does Elanor tell the truth?",
+        "input_sha256": "4a2602e90aa7442850a61ee6166776e1db8a1296a585277603e16d6f4c1c88e4"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "a80401466b9adba886d77a8138eb12d02691c842f0705d99e122e3ec25146ee1",
+    "publisher_position": 101,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Leda tells the truth. Vina says Leda lies. Delfina says Vina tells the truth. Alejandro says Delfina lies. Shaunda says Alejandro tells the truth. Does Shaunda tell the truth?",
+        "input_sha256": "fb1f3bb32c36ddf35dada7af3a5c42378ad8232683b8b820bdb87fa48eab0972"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_2 tells the truth. Person_4 says Person_2 lies. Person_1 says Person_4 tells the truth. Person_0 says Person_1 lies. Person_3 says Person_0 tells the truth. Does Person_3 tell the truth?",
+        "input_sha256": "1daa0ea1ebe1e8cc71ceebd65760483dfeeb3c596f0ee69e30bef181fe11d313"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Shaunda says Alejandro tells the truth. Alejandro says Delfina lies. Delfina says Vina tells the truth. Vina says Leda lies. Leda tells the truth. Does Shaunda tell the truth?",
+        "input_sha256": "492381cbcbc8d13a182eb2e2684085cf0c160049501476f7dc5f9b5835952b79"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "2f3b45e765dd60310e23e45896ffc8bb152b3ab19bc1b59605f2b12c7605372b",
+    "publisher_position": 22,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Sima lies. Millie says Sima tells the truth. Jerry says Millie tells the truth. Vina says Jerry lies. Maybelle says Vina tells the truth. Does Maybelle tell the truth?",
+        "input_sha256": "68e3f877682fe137ae04b4c818ac92e890b92aa7bc6732d581745f010558f313"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_3 lies. Person_2 says Person_3 tells the truth. Person_0 says Person_2 tells the truth. Person_4 says Person_0 lies. Person_1 says Person_4 tells the truth. Does Person_1 tell the truth?",
+        "input_sha256": "6282a9b8b0fe8963081fce8e384cbc9bc3be8e3748bda528236e6a4d1d48b9a3"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Maybelle says Vina tells the truth. Vina says Jerry lies. Jerry says Millie tells the truth. Millie says Sima tells the truth. Sima lies. Does Maybelle tell the truth?",
+        "input_sha256": "7b06875a211891450a5608c221678fc539064410d5d2e89af65f10309bc99b51"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "a7b6a93b3476ef40144707742b068b5f6d6938ab0b872b72e5b5c7bd342303ef",
+    "publisher_position": 16,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Ka lies. Christie says Ka tells the truth. Jerry says Christie lies. Crista says Jerry lies. Yoland says Crista tells the truth. Does Yoland tell the truth?",
+        "input_sha256": "edd144d178707c06bd80f628b082ca28bdabb0d91ee3a72de9da9b1c986e6637"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_3 lies. Person_0 says Person_3 tells the truth. Person_2 says Person_0 lies. Person_1 says Person_2 lies. Person_4 says Person_1 tells the truth. Does Person_4 tell the truth?",
+        "input_sha256": "8c408938ab9ca0ab95fe2a659df6faef17adb7790d190d5df837776e1e778947"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Yoland says Crista tells the truth. Crista says Jerry lies. Jerry says Christie lies. Christie says Ka tells the truth. Ka lies. Does Yoland tell the truth?",
+        "input_sha256": "b63b5261859a69bf3df32ee1b077586234b8d1d63ba587a622484bf773e4fce8"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "81092630a02993bd6321e8eb1124b4a1d2482a7ef58d911a555afa14efb64638",
+    "publisher_position": 244,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Shaunda tells the truth. Phoebe says Shaunda tells the truth. Ryan says Phoebe tells the truth. Christie says Ryan tells the truth. Vina says Christie tells the truth. Does Vina tell the truth?",
+        "input_sha256": "449b5438ffde1d3215c47ad700a93f57e261ba830a9211a17e2dc01230355d6a"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_3 tells the truth. Person_1 says Person_3 tells the truth. Person_2 says Person_1 tells the truth. Person_0 says Person_2 tells the truth. Person_4 says Person_0 tells the truth. Does Person_4 tell the truth?",
+        "input_sha256": "47b8246cc0d1fb9b11d166e41d6814cc0c0db2a5267e596c56eb90ef5d6709f0"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Vina says Christie tells the truth. Christie says Ryan tells the truth. Ryan says Phoebe tells the truth. Phoebe says Shaunda tells the truth. Shaunda tells the truth. Does Vina tell the truth?",
+        "input_sha256": "8737f7a82fd0d99949305fe7dae46561e06d3d66598655215fc5fbf994338974"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "9361a98c138ff230dc1f82aad435a7f554b03858f538c5f9fcf7c3eaa8e85802",
+    "publisher_position": 62,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Delfina lies. Leda says Delfina lies. Fidel says Leda lies. Sal says Fidel tells the truth. Andree says Sal lies. Does Andree tell the truth?",
+        "input_sha256": "05ee6cd20550a0ca2de5ec019e39355115c282e4f6134454678c1c93d31d3d4f"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_1 lies. Person_3 says Person_1 lies. Person_2 says Person_3 lies. Person_4 says Person_2 tells the truth. Person_0 says Person_4 lies. Does Person_0 tell the truth?",
+        "input_sha256": "1f449054b690ccdc8cdb35ad9253abd0d9ad952124e310ed89f218bcda235d74"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Andree says Sal lies. Sal says Fidel tells the truth. Fidel says Leda lies. Leda says Delfina lies. Delfina lies. Does Andree tell the truth?",
+        "input_sha256": "f3967c8102390dd4f44e64fc3ee618a8e0b9d3cb5afb1249dc0b749da371e771"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "af3db194647399ddcf41511f7e3e80edc6900c8018ce6084b49159118723cfd1",
+    "publisher_position": 11,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Audrie lies. Conception says Audrie lies. Teressa says Conception tells the truth. Delfina says Teressa lies. Helene says Delfina tells the truth. Does Helene tell the truth?",
+        "input_sha256": "1c3d75d9b90ceb4605f5e035317e31a62dcb5fed4db952bd378164ef41b27e84"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_0 lies. Person_1 says Person_0 lies. Person_4 says Person_1 tells the truth. Person_2 says Person_4 lies. Person_3 says Person_2 tells the truth. Does Person_3 tell the truth?",
+        "input_sha256": "d0d4d15c993ecbc9b8463aa8d171eae2f8490161f13df760a2f96e79fa278819"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Helene says Delfina tells the truth. Delfina says Teressa lies. Teressa says Conception tells the truth. Conception says Audrie lies. Audrie lies. Does Helene tell the truth?",
+        "input_sha256": "c0207f336ec98b46ac539458619fca9cca485b904b04ccbc9382653c1c7221b0"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "da05f2dee02d0b662931c58fdfe2036186017fe7f1cc2d8c433aa1a7f7d9494a",
+    "publisher_position": 46,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Millie tells the truth. Millicent says Millie tells the truth. Raymond says Millicent tells the truth. Crista says Raymond lies. Ka says Crista tells the truth. Does Ka tell the truth?",
+        "input_sha256": "14d7335b8d2150bf202840c347dc79d8c16f70ec808684bdf417450f13a17497"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_3 tells the truth. Person_2 says Person_3 tells the truth. Person_4 says Person_2 tells the truth. Person_0 says Person_4 lies. Person_1 says Person_0 tells the truth. Does Person_1 tell the truth?",
+        "input_sha256": "39a2c089de06af97807ada237b146061fc68f873d2ac9ad0258ea11eea1b3e30"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Ka says Crista tells the truth. Crista says Raymond lies. Raymond says Millicent tells the truth. Millicent says Millie tells the truth. Millie tells the truth. Does Ka tell the truth?",
+        "input_sha256": "a5f7f87faceeb73741eddca00405408223d120b6ad3682950783fd63a8c7145f"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "d559f005e9f394b172a2e2d41fd7b60fd1613a3cb35be37b16b96b32063b272b",
+    "publisher_position": 21,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Ryan tells the truth. Sal says Ryan tells the truth. Leda says Sal tells the truth. Rashida says Leda tells the truth. Alejandro says Rashida tells the truth. Does Alejandro tell the truth?",
+        "input_sha256": "a2a5a6d8520693ce06c68c870d53befdce95c6774385d584d25f90063dee57b4"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_3 tells the truth. Person_4 says Person_3 tells the truth. Person_1 says Person_4 tells the truth. Person_2 says Person_1 tells the truth. Person_0 says Person_2 tells the truth. Does Person_0 tell the truth?",
+        "input_sha256": "6f3627027f9e2a01f48de87a16f91982a2fb815cad9a7118c0fa8a8e2c1c6640"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Alejandro says Rashida tells the truth. Rashida says Leda tells the truth. Leda says Sal tells the truth. Sal says Ryan tells the truth. Ryan tells the truth. Does Alejandro tell the truth?",
+        "input_sha256": "6874560ee62c1e1ac558e305829313d0215ef13daa54bcfc0add31595c0c7796"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "fb93054de31101ea283aeb1a3fd36075c270b266aa3a158ecf387ab9ef255202",
+    "publisher_position": 198,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Fletcher lies. Jerry says Fletcher lies. Raymond says Jerry lies. Conception says Raymond lies. Amberly says Conception tells the truth. Does Amberly tell the truth?",
+        "input_sha256": "ba97b0e490465776f9544b64f7baa463c3f37dff3a73a0f0417cf54b5daa0746"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_2 lies. Person_3 says Person_2 lies. Person_4 says Person_3 lies. Person_1 says Person_4 lies. Person_0 says Person_1 tells the truth. Does Person_0 tell the truth?",
+        "input_sha256": "e61316d3eb30b6d30227ec0b489661a07ce27af509fd5e529bb0f5dbc95a2b45"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Amberly says Conception tells the truth. Conception says Raymond lies. Raymond says Jerry lies. Jerry says Fletcher lies. Fletcher lies. Does Amberly tell the truth?",
+        "input_sha256": "b789d1c8468e761436c636ab679e62af6951dfa100342a5f11e7bf8a37fa1a20"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "8ed7ca6b69f05fa472745d40aabcd4a1d5be8c1bdfa64a040b17c8787cb6233d",
+    "publisher_position": 80,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Christie tells the truth. Jamey says Christie tells the truth. Michael says Jamey lies. Rashida says Michael tells the truth. Teressa says Rashida tells the truth. Does Teressa tell the truth?",
+        "input_sha256": "bd6046d22a27b1d885473e653f45a1a7e39649ef10a7ad45085b918a8ff8446d"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_0 tells the truth. Person_1 says Person_0 tells the truth. Person_2 says Person_1 lies. Person_3 says Person_2 tells the truth. Person_4 says Person_3 tells the truth. Does Person_4 tell the truth?",
+        "input_sha256": "18f6d41fcfce721054e2127c781efd70f521318e537926864a6a351a369a782c"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Teressa says Rashida tells the truth. Rashida says Michael tells the truth. Michael says Jamey lies. Jamey says Christie tells the truth. Christie tells the truth. Does Teressa tell the truth?",
+        "input_sha256": "7bb1fe5707e9d5dd390613b2a39b4839674ef68129e6332b9a376d6df1b78a15"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "ba665f25fdb971fc9238605d3a5fdfc00b76d7cd9d0750c35c10bdfb41a1c161",
+    "publisher_position": 118,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Vernell lies. Michael says Vernell lies. Dallas says Michael lies. Shalonda says Dallas tells the truth. Jamey says Shalonda lies. Does Jamey tell the truth?",
+        "input_sha256": "85e4b038be07031f6c99f3ce9d5e13ee1d66e117bb70f05516f49a68df6a26c0"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_4 lies. Person_2 says Person_4 lies. Person_0 says Person_2 lies. Person_3 says Person_0 tells the truth. Person_1 says Person_3 lies. Does Person_1 tell the truth?",
+        "input_sha256": "4cd6f0610b324e5ebf8b5ad612965f4aa6c68d59ea8f252ca6c844da9e413854"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Jamey says Shalonda lies. Shalonda says Dallas tells the truth. Dallas says Michael lies. Michael says Vernell lies. Vernell lies. Does Jamey tell the truth?",
+        "input_sha256": "d71d966e70029dabb7b1bb1dac02571b7c118746a4682ba738d5cd8b517d050e"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "957d44231bbb0c8bfa3bf4de7a7a5f0e23688bb3e87f73dd1b77c7ee509ffd1e",
+    "publisher_position": 240,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Fletcher lies. Tamika says Fletcher tells the truth. Ka says Tamika lies. Sima says Ka tells the truth. Ryan says Sima tells the truth. Does Ryan tell the truth?",
+        "input_sha256": "8db36c2596f192c12dcf4f410953b14e8cb4636eae3269d4e10e54d32a19d401"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_0 lies. Person_4 says Person_0 tells the truth. Person_1 says Person_4 lies. Person_3 says Person_1 tells the truth. Person_2 says Person_3 tells the truth. Does Person_2 tell the truth?",
+        "input_sha256": "900161cfd92e91309dd27fa59a1dc8955052d79ab5d548da1cae0a4d6f708c49"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Ryan says Sima tells the truth. Sima says Ka tells the truth. Ka says Tamika lies. Tamika says Fletcher tells the truth. Fletcher lies. Does Ryan tell the truth?",
+        "input_sha256": "8d4eb654b94652b625b5f3cca5b202f064b9ffa38e476ebd67d1c48337f59b53"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "9ef2ba3d7568f444e45f9746be126747f6175bae0b9c431d450dafc1bc523630",
+    "publisher_position": 164,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Vernell tells the truth. Rashida says Vernell lies. Christie says Rashida tells the truth. Sherrie says Christie tells the truth. Jim says Sherrie lies. Does Jim tell the truth?",
+        "input_sha256": "265b98aed9025bbfad99bb4121f4627b1940c55b4e3b2a37398ca2dc37a1fc23"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_4 tells the truth. Person_2 says Person_4 lies. Person_0 says Person_2 tells the truth. Person_3 says Person_0 tells the truth. Person_1 says Person_3 lies. Does Person_1 tell the truth?",
+        "input_sha256": "017a5545b9e1aaef1603b72c84c50aaeec1d6895520217a858d754600eaa5d3c"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Jim says Sherrie lies. Sherrie says Christie tells the truth. Christie says Rashida tells the truth. Rashida says Vernell lies. Vernell tells the truth. Does Jim tell the truth?",
+        "input_sha256": "5b03ed10fa63d842c315ce85035c98d80f2a708acb934b41a34452cb3216af1e"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "315f371b34aa4aa914571feb53b8f36201d7bcec20fe5544346f5dc2836580d9",
+    "publisher_position": 113,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Jim tells the truth. Alejandro says Jim lies. Phoebe says Alejandro lies. Shaunda says Phoebe tells the truth. Kandi says Shaunda lies. Does Kandi tell the truth?",
+        "input_sha256": "b31744ab5d9dc457094b8dfb5d137f6b1887e257f4c5ee267f1bc4efe01974b4"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_1 tells the truth. Person_0 says Person_1 lies. Person_3 says Person_0 lies. Person_4 says Person_3 tells the truth. Person_2 says Person_4 lies. Does Person_2 tell the truth?",
+        "input_sha256": "9a99436df4aced11183719e52f5ab8a9a614da3eab5c4af8fb2a32b21d79ddc4"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Kandi says Shaunda lies. Shaunda says Phoebe tells the truth. Phoebe says Alejandro lies. Alejandro says Jim lies. Jim tells the truth. Does Kandi tell the truth?",
+        "input_sha256": "dc4060ec860863df4098587ad1fa288153ba0dbccee3c0e4b5128ed8e7a5e8fe"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "128934f06f2b88b50939474ce75161c13a4715f40f5d1fde3d917e6e29d7bc28",
+    "publisher_position": 73,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Jamey tells the truth. Raymond says Jamey lies. Audrie says Raymond lies. Michaela says Audrie lies. Rashida says Michaela lies. Does Rashida tell the truth?",
+        "input_sha256": "19ffbd231ed9b6936a69ab16cd830a0eddb48e535b0c8715e383e527ab8c8291"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_1 tells the truth. Person_4 says Person_1 lies. Person_0 says Person_4 lies. Person_2 says Person_0 lies. Person_3 says Person_2 lies. Does Person_3 tell the truth?",
+        "input_sha256": "c0f19778f9b6c9af73e1c63cf485a26842bf81d1c86ed23cdb3ed7cf378b1fd8"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Rashida says Michaela lies. Michaela says Audrie lies. Audrie says Raymond lies. Raymond says Jamey lies. Jamey tells the truth. Does Rashida tell the truth?",
+        "input_sha256": "53baed8bdbdf5de57341bce7de853f4bd4e22731ee9a6ec41fa28ca14263d162"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "9f691d5ad089baf8a5825d115fa858b65369e5fa4bf96a74ba58d3bf77f3c4d2",
+    "publisher_position": 227,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Helene lies. Delfina says Helene lies. Christie says Delfina tells the truth. Jerry says Christie lies. Tamika says Jerry tells the truth. Does Tamika tell the truth?",
+        "input_sha256": "d0a80fc431b305c22b53227724064e4cbb0efdfcc1bb3138ec30ee62586bbbe7"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_2 lies. Person_1 says Person_2 lies. Person_0 says Person_1 tells the truth. Person_3 says Person_0 lies. Person_4 says Person_3 tells the truth. Does Person_4 tell the truth?",
+        "input_sha256": "158e65ebf8ed801a261cafab85d149463e70556d1cd4a18480f8e61fa7870421"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Tamika says Jerry tells the truth. Jerry says Christie lies. Christie says Delfina tells the truth. Delfina says Helene lies. Helene lies. Does Tamika tell the truth?",
+        "input_sha256": "e78c9114d762c6a0e96fbf9efe1d7078b0cf328d468d1a8f4a03d54e62f13b55"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "dd9aa7177c09afc2ff165d10a02a0131908dfbb221c9755347ebba660f56f3a7",
+    "publisher_position": 154,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Sherrie tells the truth. Kandi says Sherrie tells the truth. Conception says Kandi tells the truth. Michael says Conception tells the truth. Christie says Michael tells the truth. Does Christie tell the truth?",
+        "input_sha256": "92688c02f68fa5ed822d3ba3627b45df00e4d3b2c2771a77edd731251aa500c9"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_4 tells the truth. Person_2 says Person_4 tells the truth. Person_1 says Person_2 tells the truth. Person_3 says Person_1 tells the truth. Person_0 says Person_3 tells the truth. Does Person_0 tell the truth?",
+        "input_sha256": "c13b6ab940f2d3e280008b620815dbfea06bf41d8e1374afeccb70cc9bd3df01"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Christie says Michael tells the truth. Michael says Conception tells the truth. Conception says Kandi tells the truth. Kandi says Sherrie tells the truth. Sherrie tells the truth. Does Christie tell the truth?",
+        "input_sha256": "f512bc5833e6dd11cea1d5a3ffb5ec6513ee9ed6416641989552c11a69ba3e74"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "754608bf5d6b2ef6cfa203461e45b68a4f59809e2cdcede30555cc97a2787d2f",
+    "publisher_position": 196,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Sal tells the truth. Alejandro says Sal tells the truth. Raymond says Alejandro lies. Conception says Raymond lies. Elanor says Conception lies. Does Elanor tell the truth?",
+        "input_sha256": "3e59ea1994c269c7a772868e6e7588caa245dcd6aaf126fffbebe7c055cd379e"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_4 tells the truth. Person_0 says Person_4 tells the truth. Person_3 says Person_0 lies. Person_1 says Person_3 lies. Person_2 says Person_1 lies. Does Person_2 tell the truth?",
+        "input_sha256": "a5879bd0c7865fd3addcbd46e2844e4819ee8c152268f50bda03ace09c982046"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Elanor says Conception lies. Conception says Raymond lies. Raymond says Alejandro lies. Alejandro says Sal tells the truth. Sal tells the truth. Does Elanor tell the truth?",
+        "input_sha256": "500097cf134216cbcab0a12802ba61d654a8f49b93c2b342971e7e5347ce665f"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "803d11c8a5a4690c031269f05d170ac9e46b899251ca0aad9fe6f2834dd8177a",
+    "publisher_position": 132,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Maybelle tells the truth. Osvaldo says Maybelle lies. Kandi says Osvaldo lies. Jerry says Kandi lies. Alejandro says Jerry lies. Does Alejandro tell the truth?",
+        "input_sha256": "dec1a286e1d9e81b8ed76d869c8bc79831697f587fadb53bedebb7206552fa31"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_3 tells the truth. Person_4 says Person_3 lies. Person_2 says Person_4 lies. Person_1 says Person_2 lies. Person_0 says Person_1 lies. Does Person_0 tell the truth?",
+        "input_sha256": "c828c36644bb94f529d41148e13dc4536b4f7326a590a936c41ff3651fea63ad"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Alejandro says Jerry lies. Jerry says Kandi lies. Kandi says Osvaldo lies. Osvaldo says Maybelle lies. Maybelle tells the truth. Does Alejandro tell the truth?",
+        "input_sha256": "f3745afea13b6f6546e225fa9db7b6c10b8f7a5d4ca1962b8286a3b171920ec3"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "3c494e25c7febbb2b8ba46cc0e8a7ae3841fd587be354ee6c5426564e454543f",
+    "publisher_position": 215,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Millie lies. Michael says Millie tells the truth. Vina says Michael lies. Conception says Vina tells the truth. Sima says Conception tells the truth. Does Sima tell the truth?",
+        "input_sha256": "bf4eede9beb55da96f5eb36fb4a469659c50a5bd663579cc090bffc26ed329b8"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_2 lies. Person_1 says Person_2 tells the truth. Person_4 says Person_1 lies. Person_0 says Person_4 tells the truth. Person_3 says Person_0 tells the truth. Does Person_3 tell the truth?",
+        "input_sha256": "1c4754fd634b5872535af7194a50297d1f0c2aff40dd076d6283471d5647c140"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Sima says Conception tells the truth. Conception says Vina tells the truth. Vina says Michael lies. Michael says Millie tells the truth. Millie lies. Does Sima tell the truth?",
+        "input_sha256": "9795d1867cbe35c741de53f8beb3c14d1274b8c582c56768fbfd27f84a554e60"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "354d52d4adf7fc81c177df366a7b12c5be7756d05c71fd81c3a413305817e1da",
+    "publisher_position": 156,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Antwan tells the truth. Jaymie says Antwan tells the truth. Maybelle says Jaymie tells the truth. Alexis says Maybelle lies. Millicent says Alexis lies. Does Millicent tell the truth?",
+        "input_sha256": "37def8e170e2a5a8df2a6889e474c702d94bf5a3ecb3657f004e3a65dae96bde"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_1 tells the truth. Person_2 says Person_1 tells the truth. Person_3 says Person_2 tells the truth. Person_0 says Person_3 lies. Person_4 says Person_0 lies. Does Person_4 tell the truth?",
+        "input_sha256": "330b35a8ba84f39abf0911b0ea51baf2d69404e9f397e54faaf48911550e8a22"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Millicent says Alexis lies. Alexis says Maybelle lies. Maybelle says Jaymie tells the truth. Jaymie says Antwan tells the truth. Antwan tells the truth. Does Millicent tell the truth?",
+        "input_sha256": "3af01c532af43150087693591ef5c0c0174df1982030658f819a3333a385d257"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "985c21751e3fa651f1399f43ead6ae8876dfdd9bace77a7d1e13f075cc94fef2",
+    "publisher_position": 107,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Ryan tells the truth. Shaunda says Ryan tells the truth. Leda says Shaunda lies. Teressa says Leda lies. Christie says Teressa tells the truth. Does Christie tell the truth?",
+        "input_sha256": "0187630d249e8641db7ff2cf04adfb544ccf2377f595113c696f0769cb6ee6ef"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_2 tells the truth. Person_3 says Person_2 tells the truth. Person_1 says Person_3 lies. Person_4 says Person_1 lies. Person_0 says Person_4 tells the truth. Does Person_0 tell the truth?",
+        "input_sha256": "09077b66b7cc796b7eb2165863de51ec9bf6068a42c49db6373f6f03d217f2e4"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Christie says Teressa tells the truth. Teressa says Leda lies. Leda says Shaunda lies. Shaunda says Ryan tells the truth. Ryan tells the truth. Does Christie tell the truth?",
+        "input_sha256": "244b4dab58cce1e0d164afd4ca189c4ce777dd2616ed58bf8a43d8d28c872fe7"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "57913fa9cbdd91b5879b35b7bc3d7e2e9eff5a665ed649b6cfbcca667fabc07c",
+    "publisher_position": 32,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Delfina tells the truth. Willian says Delfina tells the truth. Crista says Willian lies. Shalonda says Crista lies. Shenna says Shalonda tells the truth. Does Shenna tell the truth?",
+        "input_sha256": "c05068af060a594d4a232e66271e4a289bca095d3d77bc9c7ae8252b36d19cd8"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_1 tells the truth. Person_4 says Person_1 tells the truth. Person_0 says Person_4 lies. Person_2 says Person_0 lies. Person_3 says Person_2 tells the truth. Does Person_3 tell the truth?",
+        "input_sha256": "662df7b30add79430bf560966609128cb50d00f01345cc14474e19ab36a9d760"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Shenna says Shalonda tells the truth. Shalonda says Crista lies. Crista says Willian lies. Willian says Delfina tells the truth. Delfina tells the truth. Does Shenna tell the truth?",
+        "input_sha256": "cdd30473025dd906eb0eef6318282a736015237d59d7ae5d2f6f113557cf003a"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "34b463658b8e3d7a7c915546c8c6d9d0d556d47cbdbee1e4d59ef6af1cc7fc37",
+    "publisher_position": 218,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Sal lies. Kristian says Sal lies. Helene says Kristian lies. Inga says Helene tells the truth. Michael says Inga tells the truth. Does Michael tell the truth?",
+        "input_sha256": "0b00203e999d98fb1bdd168665fec9096a5dda075299daed21af6013ba7fdf2d"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_4 lies. Person_2 says Person_4 lies. Person_0 says Person_2 lies. Person_1 says Person_0 tells the truth. Person_3 says Person_1 tells the truth. Does Person_3 tell the truth?",
+        "input_sha256": "25e263073b72b28de081a4c57129be66d8f86d39495c68fb216cde4b0c2177a3"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Michael says Inga tells the truth. Inga says Helene tells the truth. Helene says Kristian lies. Kristian says Sal lies. Sal lies. Does Michael tell the truth?",
+        "input_sha256": "22d7e7e9a7f8658d469926bd26146cc75a6130dfba2308236ed2dc7474e17b99"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "90cd460031202465f57ad3b31ed2119d94b595bae9aa8b1c66f29b0676d3903b",
+    "publisher_position": 182,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Shaunda lies. Fletcher says Shaunda lies. Jaymie says Fletcher lies. Millie says Jaymie lies. Gwenn says Millie tells the truth. Does Gwenn tell the truth?",
+        "input_sha256": "ca35a9d0e7d3404ba1940dea7f91c93017d2674f7d1da9cca83ee1c99cd3e27c"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_4 lies. Person_0 says Person_4 lies. Person_2 says Person_0 lies. Person_3 says Person_2 lies. Person_1 says Person_3 tells the truth. Does Person_1 tell the truth?",
+        "input_sha256": "bddbbf129fa8f994c1edf1871cd916909e758d54fdd82c23a49a7345023005d4"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Gwenn says Millie tells the truth. Millie says Jaymie lies. Jaymie says Fletcher lies. Fletcher says Shaunda lies. Shaunda lies. Does Gwenn tell the truth?",
+        "input_sha256": "22204de6fe98d1ddc0f90b18155f525881913e7ab6601c65d76886cdf86ff5f5"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "8adcc14cdbb064b3b68b3b8edac0f052301ae867ec6a5effde36f92cdd440994",
+    "publisher_position": 6,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Shalonda lies. Teressa says Shalonda tells the truth. Tamika says Teressa lies. Lorine says Tamika tells the truth. Jaymie says Lorine lies. Does Jaymie tell the truth?",
+        "input_sha256": "981c9943092f3fb08b352681ffd9caec63307afc48f09e61d257b0d22efc34cc"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_2 lies. Person_4 says Person_2 tells the truth. Person_3 says Person_4 lies. Person_1 says Person_3 tells the truth. Person_0 says Person_1 lies. Does Person_0 tell the truth?",
+        "input_sha256": "2befb26b2939be8ae0678889a06d7fdd5109aae3929dbd7ad306d977ee31e874"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Jaymie says Lorine lies. Lorine says Tamika tells the truth. Tamika says Teressa lies. Teressa says Shalonda tells the truth. Shalonda lies. Does Jaymie tell the truth?",
+        "input_sha256": "ff09bdff7d47b9d152554121cdce9d095d26b31127b4e022f158c523c180062a"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "7ac6c50bbf9f33fa25b306514eaa48d53277e47eee0385f334e5b95c20c0b692",
+    "publisher_position": 225,
+    "split": "train",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Sherrie lies. Elanor says Sherrie tells the truth. Michael says Elanor tells the truth. Sima says Michael tells the truth. Shaunda says Sima lies. Does Shaunda tell the truth?",
+        "input_sha256": "339ba65dc1ace19f496c1ceb9e77578ce684dcb09771555a303453cc11e3ea18"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_3 lies. Person_0 says Person_3 tells the truth. Person_1 says Person_0 tells the truth. Person_4 says Person_1 tells the truth. Person_2 says Person_4 lies. Does Person_2 tell the truth?",
+        "input_sha256": "682ff2d503c98548740ad282f3132dec31235616683441f54a6f87c4b6df1d13"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Shaunda says Sima lies. Sima says Michael tells the truth. Michael says Elanor tells the truth. Elanor says Sherrie tells the truth. Sherrie lies. Does Shaunda tell the truth?",
+        "input_sha256": "31cb19e718030e6c74fad03f2d0e1e51d5a22ee2ebaf8d374b608e22b9f6ca44"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "b04c8902d134c0442fd3cbc85f61dbf116958c0b4213120ed00a17e475b3682e",
+    "publisher_position": 141,
+    "split": "train",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Jerry lies. Gwenn says Jerry lies. Fidel says Gwenn lies. Millicent says Fidel tells the truth. Lorine says Millicent tells the truth. Does Lorine tell the truth?",
+        "input_sha256": "900b9cd06d62b8ace7bcaf49fa4a629a6beef1a5d80b27f95ed436eb9b89f076"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_2 lies. Person_1 says Person_2 lies. Person_0 says Person_1 lies. Person_4 says Person_0 tells the truth. Person_3 says Person_4 tells the truth. Does Person_3 tell the truth?",
+        "input_sha256": "9845fd9f1569f3e73b9caaa7576f8ba87a498e832140de22e67f511e49fed044"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Lorine says Millicent tells the truth. Millicent says Fidel tells the truth. Fidel says Gwenn lies. Gwenn says Jerry lies. Jerry lies. Does Lorine tell the truth?",
+        "input_sha256": "7f5bf4207a8fe3b612333ff26707e560859e4c20671ff51b02e484dd6cac691e"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "11429644cee497d3ca835beb2fbc213c7100d8719e414567fe1a13d736019bcf",
+    "publisher_position": 175,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Sherrie lies. Gwenn says Sherrie lies. Sima says Gwenn lies. Tamika says Sima tells the truth. Millicent says Tamika tells the truth. Does Millicent tell the truth?",
+        "input_sha256": "703de548b74a5c68efd0a192714623414a1c65fd13ad869cb4501d25b53cc89c"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_2 lies. Person_0 says Person_2 lies. Person_3 says Person_0 lies. Person_4 says Person_3 tells the truth. Person_1 says Person_4 tells the truth. Does Person_1 tell the truth?",
+        "input_sha256": "55a54f8a156105d7761351e036934b3b560f7cfb5a016759d2a28f281642b4fc"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Millicent says Tamika tells the truth. Tamika says Sima tells the truth. Sima says Gwenn lies. Gwenn says Sherrie lies. Sherrie lies. Does Millicent tell the truth?",
+        "input_sha256": "d0b17f7ca8bd59362aeebe9f3f33b96b226b1adc0f5e181bd681a33159756eb5"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "9e5092a004b84dad663dcfc36ab9e4bf77d416ccbfce23aa675e132b72cb3e01",
+    "publisher_position": 60,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Delbert tells the truth. Delfina says Delbert lies. Antwan says Delfina tells the truth. Helene says Antwan lies. Sima says Helene lies. Does Sima tell the truth?",
+        "input_sha256": "52923ec3c718bd959bef908868174deb939d0ca442111f1054dd126e66904cff"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_1 tells the truth. Person_2 says Person_1 lies. Person_0 says Person_2 tells the truth. Person_3 says Person_0 lies. Person_4 says Person_3 lies. Does Person_4 tell the truth?",
+        "input_sha256": "6e6fadb88c783cea8b97ad6dbf3afb2015af70745382485f3593d2b417b35c3d"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Sima says Helene lies. Helene says Antwan lies. Antwan says Delfina tells the truth. Delfina says Delbert lies. Delbert tells the truth. Does Sima tell the truth?",
+        "input_sha256": "c949063596a8718947bed04a3c3dcd3fe4eabff4170e7ab84b5cfe8568e3bbc8"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "0dfd6283e9d04de70221d83ac14b6656cb6bcb520808ec8d16f54ecc802f4d88",
+    "publisher_position": 2,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Vina tells the truth. Helene says Vina lies. Kandi says Helene tells the truth. Jamey says Kandi lies. Ka says Jamey lies. Does Ka tell the truth?",
+        "input_sha256": "8492f84c4d03dbb625e1c77808580bf5763508738ee2a2ab634883720c5129f9"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_4 tells the truth. Person_0 says Person_4 lies. Person_3 says Person_0 tells the truth. Person_1 says Person_3 lies. Person_2 says Person_1 lies. Does Person_2 tell the truth?",
+        "input_sha256": "167f5b940c9cbbfe635c6e595fbd2f5095b7909bcb02929d1ee192b1a9307709"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Ka says Jamey lies. Jamey says Kandi lies. Kandi says Helene tells the truth. Helene says Vina lies. Vina tells the truth. Does Ka tell the truth?",
+        "input_sha256": "ba7d3fa16aad131e86746a86f0067ae92bd159d7015639a7f305d7d9d92d32d9"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "ca2da2428bb4ca8e020b410b709190e03287d95f99ae31b645d178a34580f5c1",
+    "publisher_position": 192,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Osvaldo lies. Fletcher says Osvaldo tells the truth. Michael says Fletcher tells the truth. Dallas says Michael tells the truth. Teressa says Dallas tells the truth. Does Teressa tell the truth?",
+        "input_sha256": "1ce773e80dcf4d135ee2a3023965e55402fd6a9ff6810c1d3c402208245eb276"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_3 lies. Person_1 says Person_3 tells the truth. Person_2 says Person_1 tells the truth. Person_0 says Person_2 tells the truth. Person_4 says Person_0 tells the truth. Does Person_4 tell the truth?",
+        "input_sha256": "41b1ab99f0419ff48201b730469c193fa2096156f40978789cec1fc174af432c"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Teressa says Dallas tells the truth. Dallas says Michael tells the truth. Michael says Fletcher tells the truth. Fletcher says Osvaldo tells the truth. Osvaldo lies. Does Teressa tell the truth?",
+        "input_sha256": "92105597d72de2c042bef8037cc264d0d05ea8797122a490a36e0e335a1ce930"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "204231cc1e18fddfd9c7b729acba5bc74d4a77263d4bf8d43d6b48de51e2ed3e",
+    "publisher_position": 214,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Jim lies. Delfina says Jim tells the truth. Shaunda says Delfina lies. Fidel says Shaunda lies. Sal says Fidel tells the truth. Does Sal tell the truth?",
+        "input_sha256": "620a5daff2470049e31aea9df6a68007d56106ae4e9f80db6b66fff4da4c82a4"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_2 lies. Person_0 says Person_2 tells the truth. Person_4 says Person_0 lies. Person_1 says Person_4 lies. Person_3 says Person_1 tells the truth. Does Person_3 tell the truth?",
+        "input_sha256": "189174ff4721d49eb15a4d16a2a6d880d5d4410250fd34edfbad9b2a7aacde45"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Sal says Fidel tells the truth. Fidel says Shaunda lies. Shaunda says Delfina lies. Delfina says Jim tells the truth. Jim lies. Does Sal tell the truth?",
+        "input_sha256": "8162c67072e70dad7396ea98a6170fad85410a3a6965a01092672816e3fe037e"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "8f125fa18bd0e19aff70bc8e8c642247a46de1d3c844a13ffb8c76d1e207c8f1",
+    "publisher_position": 184,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Leda lies. Fidel says Leda lies. Crista says Fidel tells the truth. Ka says Crista lies. Jim says Ka tells the truth. Does Jim tell the truth?",
+        "input_sha256": "a73744f33be94d41f26ad963a0b8a46f72395ca4f4de208ed146bf805782f510"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_4 lies. Person_1 says Person_4 lies. Person_0 says Person_1 tells the truth. Person_3 says Person_0 lies. Person_2 says Person_3 tells the truth. Does Person_2 tell the truth?",
+        "input_sha256": "4b0ba7004b2e5f506e6864ae596f2758d8cde1b3476082ff5b485ea36661e8ff"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Jim says Ka tells the truth. Ka says Crista lies. Crista says Fidel tells the truth. Fidel says Leda lies. Leda lies. Does Jim tell the truth?",
+        "input_sha256": "684b94c84adcfdbf60fcbfb62b1f6fd4a0b939945e200bf451635bfbe9c1a9fc"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "e9b65cdd543821ebca0bcb6c7d7eacbf91032ba0ae47c8cd1764d80f2d9c7b43",
+    "publisher_position": 137,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Jerry tells the truth. Raymond says Jerry tells the truth. Yoland says Raymond tells the truth. Elanor says Yoland tells the truth. Jamey says Elanor lies. Does Jamey tell the truth?",
+        "input_sha256": "850bb1a5f4006d44487f5c4df6bea87e3abc3502178b4b58b53645bdfb30f689"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_2 tells the truth. Person_3 says Person_2 tells the truth. Person_4 says Person_3 tells the truth. Person_0 says Person_4 tells the truth. Person_1 says Person_0 lies. Does Person_1 tell the truth?",
+        "input_sha256": "b3c86d52e79cdae1c6c0649f95917cad4af6dba762f87b3be6d0ca6bc85ee113"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Jamey says Elanor lies. Elanor says Yoland tells the truth. Yoland says Raymond tells the truth. Raymond says Jerry tells the truth. Jerry tells the truth. Does Jamey tell the truth?",
+        "input_sha256": "0a24f2b09be8e391eeded71660d9fb135ca79676a9a34458c37b170bb6a2abcc"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "2295209a9acb3c9e899fa74da353a96014a01c7bd3f6f3ce7e391d67d43f0b4a",
+    "publisher_position": 126,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Amberly lies. Shalonda says Amberly tells the truth. Helene says Shalonda tells the truth. Sima says Helene tells the truth. Christie says Sima tells the truth. Does Christie tell the truth?",
+        "input_sha256": "6b4810e5e3af3f84aeb3ca5407189820ee3f804c2da651c248549f907a2d6ee9"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_0 lies. Person_3 says Person_0 tells the truth. Person_2 says Person_3 tells the truth. Person_4 says Person_2 tells the truth. Person_1 says Person_4 tells the truth. Does Person_1 tell the truth?",
+        "input_sha256": "ae4cc0de3727068478add007621a4336f6d403c27edf80c297ae4697caeb015e"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Christie says Sima tells the truth. Sima says Helene tells the truth. Helene says Shalonda tells the truth. Shalonda says Amberly tells the truth. Amberly lies. Does Christie tell the truth?",
+        "input_sha256": "f0168788efa7e98f7132ffc80c5b86a8e6dded7f85363cfa8be5844fa0762cc9"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "e9a92e4918519159e07091fc911d37977e2d4b459588ab082e9f5ec20c107822",
+    "publisher_position": 151,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Yoland tells the truth. Gwenn says Yoland tells the truth. Michaela says Gwenn lies. Jamey says Michaela tells the truth. Amberly says Jamey lies. Does Amberly tell the truth?",
+        "input_sha256": "a4efa029d0a88256972b3bd75977d127b55e1aed84c7fc81e6851e97991c6f0d"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_4 tells the truth. Person_1 says Person_4 tells the truth. Person_3 says Person_1 lies. Person_2 says Person_3 tells the truth. Person_0 says Person_2 lies. Does Person_0 tell the truth?",
+        "input_sha256": "e8b6a95f3bc17d4d9bf2dc287bcfe021a6c43ce8a1b74dc33e609aadf72a76d8"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Amberly says Jamey lies. Jamey says Michaela tells the truth. Michaela says Gwenn lies. Gwenn says Yoland tells the truth. Yoland tells the truth. Does Amberly tell the truth?",
+        "input_sha256": "ece82b6462b9275e71e3cd309ce60acd980e0f1303155de1ebe5057e89f186aa"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "5bdeccf3cbf62dd2e97ff473d31f639579234453ff6ff62c91ff67e7277d8d6b",
+    "publisher_position": 90,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Jamey lies. Gwenn says Jamey tells the truth. Yoland says Gwenn tells the truth. Kandi says Yoland tells the truth. Osvaldo says Kandi tells the truth. Does Osvaldo tell the truth?",
+        "input_sha256": "fb82331e109e6c123bb78ce63d8689f72b0010fd22eda5f203137519811c84b4"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_1 lies. Person_0 says Person_1 tells the truth. Person_4 says Person_0 tells the truth. Person_2 says Person_4 tells the truth. Person_3 says Person_2 tells the truth. Does Person_3 tell the truth?",
+        "input_sha256": "2e15f02f5c0f97f59288a6135ab5a64b2f86342fb4e9d9b597ed00f681b5197d"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Osvaldo says Kandi tells the truth. Kandi says Yoland tells the truth. Yoland says Gwenn tells the truth. Gwenn says Jamey tells the truth. Jamey lies. Does Osvaldo tell the truth?",
+        "input_sha256": "7dfdb15beef820d382c1bc9502cce41069598c63968ac4077d2f8ad31c907d3f"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "d0d6bf75d2197a4447b9c974af493fb9cda023f963ec95469b65dbb6d5ca085e",
+    "publisher_position": 117,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Teressa tells the truth. Vernell says Teressa lies. Sherrie says Vernell tells the truth. Tamika says Sherrie lies. Millicent says Tamika tells the truth. Does Millicent tell the truth?",
+        "input_sha256": "1f2ab9b07cf2f25c5fcc32d7a17c8e623ed2867953fc7ed54732314e0ee2086c"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_3 tells the truth. Person_4 says Person_3 lies. Person_1 says Person_4 tells the truth. Person_2 says Person_1 lies. Person_0 says Person_2 tells the truth. Does Person_0 tell the truth?",
+        "input_sha256": "9aedc356835d6def9df7dfc109f0c5581a00a089f6186ec4c2fc08fa2b8e6cbf"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Millicent says Tamika tells the truth. Tamika says Sherrie lies. Sherrie says Vernell tells the truth. Vernell says Teressa lies. Teressa tells the truth. Does Millicent tell the truth?",
+        "input_sha256": "7bc3fe2c2ea10b8a17a6999f00ac7f44b500888a9121542ce02db37ea2a3b195"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "18cfa7e7bcc7feafaf713e7daea4a4689de3efea0d460c1456fcff59a9a6e64b",
+    "publisher_position": 23,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Phoebe tells the truth. Christie says Phoebe tells the truth. Fletcher says Christie tells the truth. Amberly says Fletcher lies. Raymond says Amberly tells the truth. Does Raymond tell the truth?",
+        "input_sha256": "d2e127ec3cd85faafba9d740201fe71cd5e557218f3c7de3cbc259132eee570e"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_3 tells the truth. Person_1 says Person_3 tells the truth. Person_2 says Person_1 tells the truth. Person_0 says Person_2 lies. Person_4 says Person_0 tells the truth. Does Person_4 tell the truth?",
+        "input_sha256": "c3318b12e66685150969d256a8cb6d4b34d868210a4eec0e3336f7d6b301136d"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Raymond says Amberly tells the truth. Amberly says Fletcher lies. Fletcher says Christie tells the truth. Christie says Phoebe tells the truth. Phoebe tells the truth. Does Raymond tell the truth?",
+        "input_sha256": "d45135504404fe4b7aff467807a7ec58969753452e54de3555a367a257627c7c"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "9422a2f1f645bc4cb1e9646a5881e49c3c337a58cf49d84ae3da7f48ecf96d4d",
+    "publisher_position": 48,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Audrie tells the truth. Yoland says Audrie lies. Shaunda says Yoland tells the truth. Raymond says Shaunda lies. Maybelle says Raymond lies. Does Maybelle tell the truth?",
+        "input_sha256": "daf1ffe05e5b29da153c8a2406501a299dc4a3f4a49e56cc35cfab0ec710b4f0"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_0 tells the truth. Person_4 says Person_0 lies. Person_3 says Person_4 tells the truth. Person_2 says Person_3 lies. Person_1 says Person_2 lies. Does Person_1 tell the truth?",
+        "input_sha256": "f577ff9a958dfb0e42452b03db66f407932698f1cc8515283974b96ffd13ae87"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Maybelle says Raymond lies. Raymond says Shaunda lies. Shaunda says Yoland tells the truth. Yoland says Audrie lies. Audrie tells the truth. Does Maybelle tell the truth?",
+        "input_sha256": "0b72203520b965079dc3a8e244202af5795dd6961c6831848e35c3843e6a9011"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "bfcc1a42d89479996b1b2c381aa8409c427d6a38a0a213bec1024ad226d3d01f",
+    "publisher_position": 209,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Fidel lies. Millicent says Fidel tells the truth. Crista says Millicent lies. Leda says Crista lies. Tamika says Leda tells the truth. Does Tamika tell the truth?",
+        "input_sha256": "91b93a6b6329c1621ee9d110d435d855c3d47cf9f7bf8d35301f1181ea34df1b"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_1 lies. Person_3 says Person_1 tells the truth. Person_0 says Person_3 lies. Person_2 says Person_0 lies. Person_4 says Person_2 tells the truth. Does Person_4 tell the truth?",
+        "input_sha256": "472d44af33684fb1ab009e802aa86905dc6a80667796ec7b062178e9b4c0edc2"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Tamika says Leda tells the truth. Leda says Crista lies. Crista says Millicent lies. Millicent says Fidel tells the truth. Fidel lies. Does Tamika tell the truth?",
+        "input_sha256": "070c5bef78b3441175d42831b6e868972c13b3a16a6d550e1cfb5ace4631317f"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "c716f495483fc8093bb96dd7120bded690c33cbd9df3753960538e0d760c5a20",
+    "publisher_position": 248,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Fletcher tells the truth. Alexis says Fletcher lies. Jerry says Alexis lies. Elanor says Jerry tells the truth. Jim says Elanor lies. Does Jim tell the truth?",
+        "input_sha256": "86a381300ecce80af23af1bd7ce10c4ce32861e85821398517bfa1c327fd99ff"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_2 tells the truth. Person_0 says Person_2 lies. Person_3 says Person_0 lies. Person_1 says Person_3 tells the truth. Person_4 says Person_1 lies. Does Person_4 tell the truth?",
+        "input_sha256": "89c06a6da7344e1783180bdef97a1ee5f6115e9973919d487319aa7aaec70a6f"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Jim says Elanor lies. Elanor says Jerry tells the truth. Jerry says Alexis lies. Alexis says Fletcher lies. Fletcher tells the truth. Does Jim tell the truth?",
+        "input_sha256": "2a7a06fd85bdb7c07a58a0c396bbcb76c5accbbdf57291b1dd8d10227f471317"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "8551ddd510da1e1761691db07677cb3f3bc32b84518d2e5f8aa300ba00ea1c38",
+    "publisher_position": 173,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Audrie lies. Jerry says Audrie tells the truth. Alejandro says Jerry lies. Jaymie says Alejandro lies. Lorine says Jaymie tells the truth. Does Lorine tell the truth?",
+        "input_sha256": "e8c8a1da04467f2ae8e25ca98658433b546b83495c92c27339b1f24021d4eda2"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_1 lies. Person_3 says Person_1 tells the truth. Person_0 says Person_3 lies. Person_2 says Person_0 lies. Person_4 says Person_2 tells the truth. Does Person_4 tell the truth?",
+        "input_sha256": "472d44af33684fb1ab009e802aa86905dc6a80667796ec7b062178e9b4c0edc2"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Lorine says Jaymie tells the truth. Jaymie says Alejandro lies. Alejandro says Jerry lies. Jerry says Audrie tells the truth. Audrie lies. Does Lorine tell the truth?",
+        "input_sha256": "133ce8b17b9ede81ce2b4790e90d223b77f0cf70b355875cea6cad4e3d08183e"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "c8001c8bcc6b1712ea140ace09cbac34afdf29e9c2cfe6db010667b1a1764acf",
+    "publisher_position": 47,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Michaela lies. Millicent says Michaela lies. Delbert says Millicent lies. Bernita says Delbert lies. Teressa says Bernita tells the truth. Does Teressa tell the truth?",
+        "input_sha256": "6fa55b3acab54f1eec559c418044fc2f9f2f9dc630ee167ec073c6babd83fdb4"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_2 lies. Person_3 says Person_2 lies. Person_1 says Person_3 lies. Person_0 says Person_1 lies. Person_4 says Person_0 tells the truth. Does Person_4 tell the truth?",
+        "input_sha256": "621ee863841b69876c81023db9955e4985b66a2796ae4799bef252a36b090d07"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Teressa says Bernita tells the truth. Bernita says Delbert lies. Delbert says Millicent lies. Millicent says Michaela lies. Michaela lies. Does Teressa tell the truth?",
+        "input_sha256": "ddbbc5e78d71b0a74dc9f884256033244aebc792a62a58f97acfbee3d5d26b98"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "1f9672fc4133c8f4ae2ba2f54b66f6a8f3421578645b412ec587bc5777a10d97",
+    "publisher_position": 27,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Fletcher lies. Phoebe says Fletcher tells the truth. Vina says Phoebe tells the truth. Andree says Vina tells the truth. Willian says Andree tells the truth. Does Willian tell the truth?",
+        "input_sha256": "03ddaf3215eb2d59a4b60a542027b45bf1ed0864902b39de7291bcd7c3b30aa5"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_1 lies. Person_2 says Person_1 tells the truth. Person_3 says Person_2 tells the truth. Person_0 says Person_3 tells the truth. Person_4 says Person_0 tells the truth. Does Person_4 tell the truth?",
+        "input_sha256": "4fa77c8556adaa4c3854e862273895af3b36ddf53d52e627d94e23fdcebff73c"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Willian says Andree tells the truth. Andree says Vina tells the truth. Vina says Phoebe tells the truth. Phoebe says Fletcher tells the truth. Fletcher lies. Does Willian tell the truth?",
+        "input_sha256": "09dee18919de3c2af3bc16090e29b6b7769ff887656e89f57660fae616fe06a5"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "dff3ed8a71fcab1faaaf2a0db57e136c99bae3e6f8f614a31bac4d1de584258b",
+    "publisher_position": 36,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Fidel lies. Fletcher says Fidel tells the truth. Yoland says Fletcher lies. Raymond says Yoland lies. Leda says Raymond lies. Does Leda tell the truth?",
+        "input_sha256": "60d651dc4f704cd05b84a5b3611c93d2553058dae22d2ff23406c67706c66454"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_0 lies. Person_1 says Person_0 tells the truth. Person_4 says Person_1 lies. Person_3 says Person_4 lies. Person_2 says Person_3 lies. Does Person_2 tell the truth?",
+        "input_sha256": "8d5e3bbff94b066623592f746ece1fef020afad2fbabe30cc7a712673726645a"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Leda says Raymond lies. Raymond says Yoland lies. Yoland says Fletcher lies. Fletcher says Fidel tells the truth. Fidel lies. Does Leda tell the truth?",
+        "input_sha256": "6e219728971c49e6e4376af7125dd523d00221ccf4d575cb6519a452a0c581d4"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "af620eff619d01b2040d123490fbe6156c3c810a52a810b70957c15f2dfbec98",
+    "publisher_position": 39,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Jamey lies. Vernell says Jamey tells the truth. Millicent says Vernell lies. Rashida says Millicent tells the truth. Vina says Rashida tells the truth. Does Vina tell the truth?",
+        "input_sha256": "a6b26fe6ae696537a32c9166658bd2f6cb1c93b337c02657104e893af7005384"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_0 lies. Person_3 says Person_0 tells the truth. Person_1 says Person_3 lies. Person_2 says Person_1 tells the truth. Person_4 says Person_2 tells the truth. Does Person_4 tell the truth?",
+        "input_sha256": "ff203459b00485c1399874c4acdfa795d5a8fc8ace397fb15e9f3cccaa372be1"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Vina says Rashida tells the truth. Rashida says Millicent tells the truth. Millicent says Vernell lies. Vernell says Jamey tells the truth. Jamey lies. Does Vina tell the truth?",
+        "input_sha256": "31abc765f3f1fa2324a95f308224e605a85ec8104090848252cc0c3facb36e8f"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "73de84c6c736d4ba7954638657a81240a635bed23df05b2a0c888094e1653a69",
+    "publisher_position": 170,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Alejandro lies. Bernita says Alejandro lies. Andree says Bernita tells the truth. Sima says Andree tells the truth. Inga says Sima tells the truth. Does Inga tell the truth?",
+        "input_sha256": "d50bb82e55178edb257c48f8382415a1626877377c735e6c10ee98e41e26781e"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_0 lies. Person_2 says Person_0 lies. Person_1 says Person_2 tells the truth. Person_4 says Person_1 tells the truth. Person_3 says Person_4 tells the truth. Does Person_3 tell the truth?",
+        "input_sha256": "e2b856c1157728b708f0cb0854edd1e8edda25c61cd84714549f9b63087d1e9e"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Inga says Sima tells the truth. Sima says Andree tells the truth. Andree says Bernita tells the truth. Bernita says Alejandro lies. Alejandro lies. Does Inga tell the truth?",
+        "input_sha256": "ccedf226ab5ba194d13dd7eda7bb59a7a88be114ca5ed0ff97d5650787e47f1b"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "04a361c1e7fb59787a884c2d669758f00562edf35f04e673ebd6f40a71ebd479",
+    "publisher_position": 94,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Jamey tells the truth. Delfina says Jamey lies. Vina says Delfina tells the truth. Teressa says Vina tells the truth. Conception says Teressa lies. Does Conception tell the truth?",
+        "input_sha256": "49b3fd70318aa2a29235a601bca55421e65b5c70bb0c8e4f59da19730dc57235"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_2 tells the truth. Person_1 says Person_2 lies. Person_4 says Person_1 tells the truth. Person_3 says Person_4 tells the truth. Person_0 says Person_3 lies. Does Person_0 tell the truth?",
+        "input_sha256": "b961e76f569a3d15fdfcd61a0da3a1a75eb3756358428c0ba285d9dd86b4f625"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Conception says Teressa lies. Teressa says Vina tells the truth. Vina says Delfina tells the truth. Delfina says Jamey lies. Jamey tells the truth. Does Conception tell the truth?",
+        "input_sha256": "d7a7612ef2f40fb4b9d4488e2946ec84c270ace5b69f4b64f552de46c4322406"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "0af66cd8d0518cff80717aaef5425c7b02cf9831c8fcea40fc68fb931b4f2192",
+    "publisher_position": 235,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Inga lies. Audrie says Inga lies. Rashida says Audrie lies. Willian says Rashida tells the truth. Amberly says Willian lies. Does Amberly tell the truth?",
+        "input_sha256": "55f7826b365e651e524ad6f62460c6ebda349dec886db47bcb486a1863de5a17"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_2 lies. Person_1 says Person_2 lies. Person_3 says Person_1 lies. Person_4 says Person_3 tells the truth. Person_0 says Person_4 lies. Does Person_0 tell the truth?",
+        "input_sha256": "c24f203d0afa8a96e5e45cc4a87917b50d5b78ff2aea07bf26438bf55b889600"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Amberly says Willian lies. Willian says Rashida tells the truth. Rashida says Audrie lies. Audrie says Inga lies. Inga lies. Does Amberly tell the truth?",
+        "input_sha256": "c931103635b3c1da3329e642bbfe3b42c1d45ec89b57ae1fd769f6142afbb976"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "4ff5f279c0deb857f45d6b5048632d9bda0589a175eeea9204fe17eb9ec5b1c2",
+    "publisher_position": 224,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Inga tells the truth. Elanor says Inga lies. Millicent says Elanor tells the truth. Willian says Millicent tells the truth. Alejandro says Willian tells the truth. Does Alejandro tell the truth?",
+        "input_sha256": "b7fe48e2bb4c7617eaec824cac995eb0761e02349346621473a8c6cf4589e1b5"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_2 tells the truth. Person_1 says Person_2 lies. Person_3 says Person_1 tells the truth. Person_4 says Person_3 tells the truth. Person_0 says Person_4 tells the truth. Does Person_0 tell the truth?",
+        "input_sha256": "7a5695ef97cda70e671ff44c56ab098ab8a0481c857ba479580525670574d80e"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Alejandro says Willian tells the truth. Willian says Millicent tells the truth. Millicent says Elanor tells the truth. Elanor says Inga lies. Inga tells the truth. Does Alejandro tell the truth?",
+        "input_sha256": "21d823a514c15b5db63fef0a5d876b9ef1f8059a0049cd31b823972151dd4a86"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "b953540fe73acc512470353021fe44cbdc84efe51d055b95208822d8e76a362b",
+    "publisher_position": 133,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Alejandro lies. Vina says Alejandro lies. Vernell says Vina tells the truth. Fidel says Vernell lies. Inga says Fidel tells the truth. Does Inga tell the truth?",
+        "input_sha256": "fa32d3a534ad56df226975b519d7f5dfabd232598a231a67d9e66d8c8629a34e"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_0 lies. Person_4 says Person_0 lies. Person_3 says Person_4 tells the truth. Person_1 says Person_3 lies. Person_2 says Person_1 tells the truth. Does Person_2 tell the truth?",
+        "input_sha256": "c33d07a2fcd4764049210f7ca70ca0938cb0d27e55079bc5d3f69fc56ad708b3"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Inga says Fidel tells the truth. Fidel says Vernell lies. Vernell says Vina tells the truth. Vina says Alejandro lies. Alejandro lies. Does Inga tell the truth?",
+        "input_sha256": "70e8d7ae0b6998ac0451203acc047aa6540a214698674556a95661ad802d5ac2"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "2ce8c2a78ed807cadbba42462fe547af0b71901d95d65c51ab6fc37fe1e2d1e6",
+    "publisher_position": 177,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Millicent lies. Lorine says Millicent lies. Rashida says Lorine lies. Sima says Rashida lies. Phoebe says Sima tells the truth. Does Phoebe tell the truth?",
+        "input_sha256": "eeb0f29461b216e20ca341cd81ba646bdfc7d5c2bad7a0bf5886942a663a4ef8"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_1 lies. Person_0 says Person_1 lies. Person_3 says Person_0 lies. Person_4 says Person_3 lies. Person_2 says Person_4 tells the truth. Does Person_2 tell the truth?",
+        "input_sha256": "893afe13ba47d8a73cb85373488611ca20f745ef8531b99f98c6ff754d112aef"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Phoebe says Sima tells the truth. Sima says Rashida lies. Rashida says Lorine lies. Lorine says Millicent lies. Millicent lies. Does Phoebe tell the truth?",
+        "input_sha256": "c8610f2e375d7f4ed6c3ecf5fd5c70baadf7ce7b2dce9046cf8d36280a1ca708"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "0a1b5d9a64e435aa42207c2435a9fa910ed32c5ac690d100eb25b9adb6aaf1a2",
+    "publisher_position": 203,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Millicent lies. Ka says Millicent lies. Sima says Ka tells the truth. Dallas says Sima tells the truth. Jamey says Dallas lies. Does Jamey tell the truth?",
+        "input_sha256": "550f72b9fe04bea139950af80b5433aec5211005e1dbc6ca75b5723b95defc8f"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_3 lies. Person_2 says Person_3 lies. Person_4 says Person_2 tells the truth. Person_0 says Person_4 tells the truth. Person_1 says Person_0 lies. Does Person_1 tell the truth?",
+        "input_sha256": "6da0357982a21e5ce7120010d068180c09c373898f1a9d3388b34e780ee78a14"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Jamey says Dallas lies. Dallas says Sima tells the truth. Sima says Ka tells the truth. Ka says Millicent lies. Millicent lies. Does Jamey tell the truth?",
+        "input_sha256": "67cfdb24cef5292d8914b84d8a52ca990cb0f1478452f90183a5c94c4d1d6778"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "b36d39a86c3075165bc632fbc0856a5a63bb5a17fa5adf91abc44b3506ecbc12",
+    "publisher_position": 148,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Willian tells the truth. Michaela says Willian tells the truth. Sima says Michaela lies. Inga says Sima tells the truth. Audrie says Inga lies. Does Audrie tell the truth?",
+        "input_sha256": "204d2d956eaf562b2cdf1b254bc84e4c5c040fe68e274a1a6be56a846c8f1535"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_4 tells the truth. Person_2 says Person_4 tells the truth. Person_3 says Person_2 lies. Person_1 says Person_3 tells the truth. Person_0 says Person_1 lies. Does Person_0 tell the truth?",
+        "input_sha256": "592236ad315f556bd6c63c3e5ebc943b884d4a5a43a41072b6775950dbc30212"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Audrie says Inga lies. Inga says Sima tells the truth. Sima says Michaela lies. Michaela says Willian tells the truth. Willian tells the truth. Does Audrie tell the truth?",
+        "input_sha256": "ef2f872d5718575bb2c41912cb57da4d1c7e543186fff2ad47a2b22097ce7131"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "8caba047b40b0c2eb16ac7aa8ae6b25e7d72af3915432bd2019866c6c51829f0",
+    "publisher_position": 49,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Fletcher lies. Teressa says Fletcher lies. Vernell says Teressa lies. Dallas says Vernell lies. Millicent says Dallas tells the truth. Does Millicent tell the truth?",
+        "input_sha256": "86302436012a1c5cdf64624422befced177ef9482267291edc9ccc6f060676ff"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_1 lies. Person_3 says Person_1 lies. Person_4 says Person_3 lies. Person_0 says Person_4 lies. Person_2 says Person_0 tells the truth. Does Person_2 tell the truth?",
+        "input_sha256": "b14c42df57a8ee261048639e87b09cdb4d0d879b5611d354ee33a669ee418a47"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Millicent says Dallas tells the truth. Dallas says Vernell lies. Vernell says Teressa lies. Teressa says Fletcher lies. Fletcher lies. Does Millicent tell the truth?",
+        "input_sha256": "e74f2f68202bcb79e6a1be5ccd9ee43acc78d48efd2b3c1745a3940ecdc596f5"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "a78acbf048583ae750ee5af54327f1a87a53fcca5943414758a41f9b1bf45395",
+    "publisher_position": 42,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Jaymie tells the truth. Millicent says Jaymie lies. Millie says Millicent tells the truth. Vina says Millie lies. Leda says Vina tells the truth. Does Leda tell the truth?",
+        "input_sha256": "4054760ee88517c9cb2b42e8114d49a5188e01d89b83615a0c431c0b1b6c2b9d"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_0 tells the truth. Person_2 says Person_0 lies. Person_3 says Person_2 tells the truth. Person_4 says Person_3 lies. Person_1 says Person_4 tells the truth. Does Person_1 tell the truth?",
+        "input_sha256": "81ef79dd1f11728f9da4396a081f30b6916f8bfc598bc0ac4b7ea67565e9a1a2"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Leda says Vina tells the truth. Vina says Millie lies. Millie says Millicent tells the truth. Millicent says Jaymie lies. Jaymie tells the truth. Does Leda tell the truth?",
+        "input_sha256": "f3d19d2c53c3bbf628a2f2c0dbc32cf5ad9d5b2d96194c08e58f85a225834e49"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "90b2ce45ee6c73f29869cbf1d81e70642f60c1ac0054356ba5afa983632a73d1",
+    "publisher_position": 26,
+    "split": "test",
+    "target": "Yes",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Leda tells the truth. Alexis says Leda lies. Sal says Alexis lies. Phoebe says Sal tells the truth. Gwenn says Phoebe tells the truth. Does Gwenn tell the truth?",
+        "input_sha256": "b0396f3717362be9c370e13f183b5687ad55875782a879a9ee3d831c3dac8792"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_2 tells the truth. Person_0 says Person_2 lies. Person_4 says Person_0 lies. Person_3 says Person_4 tells the truth. Person_1 says Person_3 tells the truth. Does Person_1 tell the truth?",
+        "input_sha256": "88b12ba7447de4f8cae4c0e6a183fd51d3c36a9bc088bfcf196844aa768b3c71"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Gwenn says Phoebe tells the truth. Phoebe says Sal tells the truth. Sal says Alexis lies. Alexis says Leda lies. Leda tells the truth. Does Gwenn tell the truth?",
+        "input_sha256": "d3f6fb4c4d355c1573f7074456f6099fc01ccfb554ecdcbde3231539025766d0"
+      }
+    ]
+  },
+  {
+    "task": "web_of_lies",
+    "id": "0b7ef4493c0668d1f9309d970ef8f0f589d5cd192dbee41cb5d2401a889a1938",
+    "publisher_position": 64,
+    "split": "test",
+    "target": "No",
+    "variants": [
+      {
+        "kind": "original",
+        "input": "Question: Crista lies. Michael says Crista tells the truth. Audrie says Michael lies. Sherrie says Audrie lies. Michaela says Sherrie tells the truth. Does Michaela tell the truth?",
+        "input_sha256": "2e7e42dca8379cea6e3bff574e880bfc13b05496d9f933bea673208ec8551d90"
+      },
+      {
+        "kind": "entity_rename",
+        "input": "Question: Person_1 lies. Person_2 says Person_1 tells the truth. Person_0 says Person_2 lies. Person_4 says Person_0 lies. Person_3 says Person_4 tells the truth. Does Person_3 tell the truth?",
+        "input_sha256": "10d3c90814ecb662896321cfa6dee12bb22e4df1d01f2a010c0b297c125f324f"
+      },
+      {
+        "kind": "statement_reorder",
+        "input": "Question: Michaela says Sherrie tells the truth. Sherrie says Audrie lies. Audrie says Michael lies. Michael says Crista tells the truth. Crista lies. Does Michaela tell the truth?",
+        "input_sha256": "ccf48922324429538930c3817dd691d2ce39fe106377e9dbfce34f476cbb65ce"
+      }
+    ]
+  }
+]

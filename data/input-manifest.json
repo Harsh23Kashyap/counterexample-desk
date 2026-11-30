@@ -1,0 +1,45 @@
+{
+  "hf_dataset": "lukaemon/bbh",
+  "hf_revision": "982bb89fd79532a8ac676a61fc42eb1aeec63f99",
+  "official_bbh_repository": "suzgunmirac/BIG-Bench-Hard",
+  "official_bbh_revision": "9ee07bd481feebf959a6b59d61ea57bdcf30964d",
+  "files": [
+    {
+      "file": "sources/navigate.parquet",
+      "url": "https://huggingface.co/datasets/lukaemon/bbh/resolve/982bb89fd79532a8ac676a61fc42eb1aeec63f99/navigate/test-00000-of-00001.parquet",
+      "bytes": 9535,
+      "sha256": "ea2c81b9b19321c0183f2c4b2d59197af01c08d41247105183733b2cfbad3658"
+    },
+    {
+      "file": "sources/web_of_lies.parquet",
+      "url": "https://huggingface.co/datasets/lukaemon/bbh/resolve/982bb89fd79532a8ac676a61fc42eb1aeec63f99/web_of_lies/test-00000-of-00001.parquet",
+      "bytes": 15125,
+      "sha256": "ad0a5707016259f060927a7a777bb0434c5e5293da0f6570e4e185919c434f11"
+    },
+    {
+      "file": "sources/bbh-bbh-navigate.json",
+      "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/navigate.json",
+      "bytes": 55163,
+      "sha256": "b7944dfd3c81da5c4815bd75b00d6fa3c64140823498e78ed496f4c3d36f7f0d"
+    },
+    {
+      "file": "sources/bbh-bbh-web_of_lies.json",
+      "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/web_of_lies.json",
+      "bytes": 52964,
+      "sha256": "3e60323f8514a107fdb4edf35f8832a9171c5a09c0eaa47823559de905e8ab8b"
+    },
+    {
+      "file": "sources/bbh-LICENSE",
+      "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/LICENSE",
+      "bytes": 1068,
+      "sha256": "4ef2ff4295d26ab6211235039c132697408cec5391d2c091b41e983771978db8"
+    },
+    {
+      "file": "sources/bbh-README.md",
+      "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/README.md",
+      "bytes": 3475,
+      "sha256": "9c41105f4a349fcba7f87a422df0e744a9ed8e7a30c2db6676a9ecad372bc9db"
+    }
+  ],
+  "scope": "Pinned acquisition only; equality/grammar preflight and experiment freeze remain pending."
+}

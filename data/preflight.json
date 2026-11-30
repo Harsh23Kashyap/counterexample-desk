@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "publisher_queries_checked": 500,
+  "selected_queries": 128,
+  "train": 64,
+  "test": 64,
+  "variant_inputs_checked": 384,
+  "independent_task_oracles": 2,
+  "source_rows_equal": true,
+  "cohort_sha256": "27de2d5b228b1ff4a7c7e379eecd146d36665dadf4cbec48f4b7bbf16ebc30f4",
+  "natural_model_outputs_generated": 0,
+  "scope": "Input integrity and task-meaning preservation only; no target-model/program outcomes generated or selected."
+}
