@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "probes": [
+    {
+      "probe": "private_read",
+      "returncode": 0,
+      "denied": true
+    },
+    {
+      "probe": "file_write",
+      "returncode": 0,
+      "denied": true
+    },
+    {
+      "probe": "network",
+      "returncode": 0,
+      "denied": true
+    },
+    {
+      "probe": "fork",
+      "returncode": 0,
+      "denied": true
+    }
+  ],
+  "scope": "Authored OS-boundary probes, not generated programs. Uses deny-network, deny-writes, deny-Users-read and deny-fork with runtime-read exception, plus AST API allowlist, CPU/wall watchdog and sampled RSS watchdog. This is not a general security certification.",
+  "rss_limit_note": "Parent samples RSS after50ms communicate timeouts; threshold can be overshot between samples. Darwin DATA/AS cap attempts failed before inference and remain retained; no hard kernel memory-cap claim.",
+  "natural_model_outputs_generated": 0
+}

@@ -1,0 +1,29 @@
+{
+  "model": "qwen2.5-coder:14b-instruct",
+  "digest": "9ec8897f747e246e970bc5cfdda85d22f1123dc2e3d34978a010a75968716849",
+  "parameter_size": "14.8B",
+  "quantization": "Q4_K_M",
+  "runtime": "Ollama",
+  "runtime_version": "0.17.4",
+  "template_sha256": "1e65450c30670713aa47fe23e8b9662bdf4065e81cc8e3cbfaa98924fcc0d320",
+  "model_info_sha256": "65daa6a9f1b32dfcbffee8b2e7598e12424c2116ceb624446c9a66d2e6e65c16",
+  "sampling": {
+    "target": {
+      "temperature": 0,
+      "top_p": 1,
+      "top_k": 40,
+      "repeat_penalty": 1,
+      "num_ctx": 8192,
+      "num_predict": 256
+    },
+    "code": {
+      "temperature": 0.1,
+      "top_p": 0.95,
+      "top_k": 40,
+      "repeat_penalty": 1,
+      "num_ctx": 8192,
+      "num_predict": 1024
+    }
+  },
+  "scope": "Existing local quantized14B model; not paper32B/full8-task reproduction. No natural inference executed while preparing this manifest."
+}
