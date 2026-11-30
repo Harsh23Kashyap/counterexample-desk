@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Counterexample Desk — same route, different answer</title>
+    <meta
+      name="description"
+      content="A working desk for inspecting executable explanations: 396 saved model responses, twelve generated programs, and exact behavioral comparisons."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style id="ui-page-styles"></style>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main id="ui-content">
+      <a class="skip" href="#desk-heading">Skip to the comparison desk</a>
+      <header>
+        <a class="wordmark" href="./">Counterexample <i>Desk</i></a>
+        <nav aria-label="Page controls">
+          <button id="theme">Dark theme</button
+          ><button id="text-size">Larger text</button
+          ><button id="edit-open">Edit page</button
+          ><button id="source-open">View source</button>
+        </nav>
+      </header>
+      <section class="opening">
+        <div>
+          <p class="eyebrow">An executable-explanation study</p>
+          <h1>Same route.<br />Different <em>answer.</em></h1>
+          <p class="lead">
+            Can meaning-preserving variants help us choose a program that
+            predicts a model?
+          </p>
+          <p>
+            Not in this candidate pool. Both selection rules chose the same
+            programs. The useful part is seeing exactly where those programs
+            break.
+          </p>
+          <div class="actions">
+            <button id="inspect" class="primary">
+              Inspect this mismatch ↘</button
+            ><button id="queue-open">Build a review queue</button>
+          </div>
+        </div>
+        <figure class="hero-diagram">
+          <div class="figure-heading">
+            <span>One saved comparison</span><span>Navigate / code-01</span>
+          </div>
+          <svg
+            viewBox="0 0 520 220"
+            role="img"
+            aria-labelledby="hero-title hero-desc"
+          >
+            <title id="hero-title">Saved target and program answer flow</title>
+            <desc id="hero-desc">
+              The task answer stays Yes. The saved model answers Yes to both
+              wordings, while the generated program changes from Yes to No. This
+              schematic is not an internal reasoning trace.
+            </desc>
+            <g fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="22" y="65" width="95" height="90" rx="3" />
+              <path
+                d="M38 85h60m-60 20h45m-45 20h60m-60 12h35M117 110h65V45h110m-110 65v65h110"
+              />
+              <circle cx="324" cy="45" r="27" />
+              <rect x="297" y="148" width="54" height="54" rx="2" />
+              <path d="M351 45h83m-83 130h83" />
+              <circle cx="465" cy="45" r="20" />
+              <path
+                class="program-end"
+                d="M445 155l40 40m0-40-40 40"
+                stroke-width="4"
+              />
+            </g>
+            <g class="moving-evidence">
+              <rect
+                x="101"
+                y="102"
+                width="16"
+                height="16"
+                fill="currentColor"
+              />
+            </g>
+          </svg>
+          <table class="answer-key">
+            <caption>
+              Recorded predictions
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Wording</th>
+                <th scope="col">Target</th>
+                <th scope="col">Program</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Original</th>
+                <td>Yes</td>
+                <td>Yes</td>
+              </tr>
+              <tr>
+                <th scope="row">Variant</th>
+                <td>Yes</td>
+                <td class="changed">No</td>
+              </tr>
+            </tbody>
+          </table>
+          <p id="motion-step" class="small">
+            The route still returns to its starting point. The answers above are
+            saved observations.
+          </p>
+          <div class="actions">
+            <button id="play">Play replay</button
+            ><button id="next-step">Next step</button
+            ><button id="reset-motion">Reset</button>
+          </div>
+          <figcaption>
+            Post-run illustration, selected from valid held-out program-only
+            changes. It is not a representative sample.
+          </figcaption>
+        </figure>
+      </section>
+      <section class="finding" aria-label="Primary finding">
+        <div>
+          <strong>0.00 <span>pp</span></strong>
+          <p>
+            variant-aware − original selection<br />95% paired interval [0.00,
+            0.00]
+          </p>
+        </div>
+        <div>
+          <strong>11.46<span>%</span></strong>
+          <p>held-out program/model agreement</p>
+        </div>
+        <div>
+          <strong>38.54<span>%</span></strong>
+          <p>training-selected constant control</p>
+        </div>
+      </section>
+      <p class="scope">
+        Two tasks, a quantized 14B target and twelve generated programs.
+        Behavioral agreement does not establish internal faithfulness.
+      </p>
+      <p id="load-status" role="status">Loading checked evidence…</p>
+      <button id="retry" hidden>Retry evidence</button>
+      <details id="desk">
+        <summary>
+          <span>01 / Inspect a saved comparison</span
+          ><span>Exact wording, code and observed answers</span>
+        </summary>
+        <section aria-labelledby="desk-heading">
+          <h2 id="desk-heading" tabindex="-1">
+            What changed between the inputs?
+          </h2>
+          <div class="desk-layout">
+            <div class="case-picker">
+              <details id="case-browser">
+                <summary>Choose another question</summary>
+                <label
+                  >Find a question<input
+                    id="search"
+                    type="search"
+                    placeholder="Input text or case ID"
+                /></label>
+                <div class="filters">
+                  <label
+                    >Task<select id="task-filter">
+                      <option value="all">Both tasks</option>
+                      <option value="navigate">Navigate</option>
+                      <option value="web_of_lies">Web of Lies</option>
+                    </select></label
+                  ><label
+                    >Split<select id="split-filter">
+                      <option value="all">Train + test</option>
+                      <option value="train">Training</option>
+                      <option value="test">Held out</option>
+                    </select></label
+                  ><label
+                    >Behavior<select id="state-filter">
+                      <option value="all">All states</option>
+                      <option value="both_stable">Both stable</option>
+                      <option value="model_only">Only target changes</option>
+                      <option value="program_only">Only program changes</option>
+                      <option value="both_change">Both change</option>
+                      <option value="invalid">Invalid pair</option>
+                    </select></label
+                  >
+                </div>
+                <p id="case-count" role="status"></p>
+                <div id="case-list"></div>
+                <button id="more">Show 20 more</button>
+              </details>
+            </div>
+            <div class="comparison">
+              <h3 id="comparison-heading" tabindex="-1">Selected comparison</h3>
+              <p id="case-meta" class="small"></p>
+              <fieldset>
+                <legend>Generated program</legend>
+                <div id="candidates" class="segments"></div>
+              </fieldset>
+              <fieldset>
+                <legend>Compare original with</legend>
+                <div class="segments">
+                  <button data-variant="1">Variant 1</button
+                  ><button data-variant="2">Variant 2</button>
+                </div>
+              </fieldset>
+              <p id="selection-note" class="small"></p>
+              <p id="behavior" class="behavior" role="status"></p>
+              <div class="input-lanes">
+                <article>
+                  <h3>Original wording</h3>
+                  <pre id="original-input"></pre>
+                  <div id="original-answers"></div>
+                </article>
+                <article>
+                  <h3>Meaning-preserving variant</h3>
+                  <pre id="variant-input"></pre>
+                  <div id="variant-answers"></div>
+                </article>
+              </div>
+              <details>
+                <summary>Changed words</summary>
+                <p>
+                  Token alignment highlights edits; it does not identify why
+                  either system answered as it did.
+                </p>
+                <div id="word-diff"></div>
+              </details>
+              <details>
+                <summary>Read the generated program</summary>
+                <button id="copy-code" disabled>Copy code</button>
+                <pre
+                  id="code"
+                  tabindex="0"
+                  role="region"
+                  aria-label="Generated Python program"
+                ></pre>
+                <p id="code-hash" class="small"></p>
+              </details>
+              <p id="case-scope" class="small"></p>
+              <div class="actions">
+                <button id="export-comparison" disabled>
+                  Export exact comparison ↓</button
+                ><button id="save-open" disabled>Review this comparison</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </details>
+      <details id="queue-section">
+        <summary>
+          <span>02 / Your review queue</span
+          ><span>Save a note, export it, replay locally</span>
+        </summary>
+        <p>
+          Personal notes stay in this browser and never change source labels or
+          study totals. The exported queue is checked against the saved study
+          before trusted program replay.
+        </p>
+        <p id="storage-status" role="status"></p>
+        <fieldset id="note-form">
+          <legend>Current comparison</legend>
+          <p id="note-identity" class="small"></p>
+          <label
+            >Disposition<select id="disposition" disabled>
+              <option value="investigate">Investigate</option>
+              <option value="parser_fragility">
+                Possible parser fragility
+              </option>
+              <option value="target_disagreement">
+                Target/program disagreement
+              </option>
+              <option value="uncertain">Uncertain</option>
+            </select></label
+          ><label
+            >Your note<textarea
+              id="note"
+              disabled
+              maxlength="1600"
+              rows="3"
+              placeholder="What would you check next?"
+            ></textarea></label
+          ><button id="save-note" disabled>Save to review queue</button>
+        </fieldset>
+        <p id="queue-status" role="status"></p>
+        <div id="queue-list"></div>
+        <div class="actions">
+          <button id="export-queue">Export JSON queue ↓</button
+          ><button id="export-markdown">Export Markdown ↓</button
+          ><button id="clear-queue">Clear this queue</button
+          ><button id="undo" hidden>Undo removal</button>
+        </div>
+        <pre>python3 triage.py counterexample-review-queue.json --replay</pre>
+        <p class="small">
+          Replay uses the original bounded local Python executor. The website
+          makes no fresh model calls and does not execute uploaded code.
+        </p>
+      </details>
+      <details id="study-detail">
+        <summary>
+          <span>03 / The complete study</span
+          ><span>Negative result, controls and reproducible records</span>
+        </summary>
+        <h2>Selection tied. The control did better.</h2>
+        <p>
+          Each task gets equal weight. Strict tracking counts invalid answers as
+          zero. The paired interval is degenerate because the two rules produce
+          identical outcomes in this fixed pool.
+        </p>
+        <div id="selector-chart"></div>
+        <div id="selector-table"></div>
+        <h2>Most program executions failed.</h2>
+        <p>
+          Across training and test, 468 executions succeeded and 1,836 ended in
+          a program error. Successful execution is separate from obtaining a
+          valid Yes/No answer.
+        </p>
+        <div id="execution-chart"></div>
+        <div id="execution-table"></div>
+        <h2>Stability has five outcomes.</h2>
+        <p>
+          These counts include every augmented-selected tied candidate. They are
+          not distinct-question counts. An invalid pair is never counted as
+          agreement.
+        </p>
+        <div id="stability-table"></div>
+        <details>
+          <summary>Protocol, sources and limits</summary>
+          <p>
+            The prospective cohort has 64 Navigate and 64 Web of Lies questions,
+            with 32 training and 32 test questions per task and two
+            meaning-preserving variants per original. Two independent task
+            implementations agree on all 500 source labels and all 384 selected
+            inputs.
+          </p>
+          <p>
+            Exactly 384 target responses and twelve program generations were
+            collected from pinned Qwen2.5-Coder 14B Instruct Q4_K_M under Ollama
+            0.17.4. No candidate was refined, replaced or dropped after
+            outcomes. All 2,304 first program executions were independently
+            checked, and fresh replay reproduced their complete records and
+            summary without another model call.
+          </p>
+          <p>
+            This is a two-task adaptation of Code as Explanations, not its
+            eight-task reproduction. The quantized model, output limits, native
+            parsing, small candidate pool and restricted executor limit
+            interpretation. This is one fixed collection, not evidence of model
+            repeatability. Human usability has not been measured.
+          </p>
+          <p>
+            <a href="https://arxiv.org/abs/2611.14704">Read the paper</a> ·
+            <a
+              href="https://github.com/rajesh-lab/code-as-explanations/tree/4cb7e661d314df71c25419fa780a317ffe501160"
+              >Pinned author artifact</a
+            >
+            ·
+            <a href="https://github.com/Harsh23Kashyap/counterexample-desk"
+              >Code, protocol and saved results</a
+            >
+          </p>
+          <pre>
+python3 -m unittest discover -s tests
+python3 website/check_release.py
+python3 review.py check comparison.json --replay</pre
+          >
+          <p>
+            See the repository’s third-party notices for benchmark, model and
+            author-code attribution. Scientific input and first-output seals
+            remain separate.
+          </p>
+        </details>
+      </details>
+      <footer>
+        <p>
+          Built by Harsh Kashyap ·
+          <a href="mailto:harsh.kashyap2001@gmail.com">Get in touch</a>
+        </p>
+        <p class="small">
+          Independent research application. Personal reviews are not new
+          scientific results.
+        </p>
+      </footer>
+    </main>
+    <!--EDITOR-->
+  </body>
+</html>
